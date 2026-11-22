@@ -14,6 +14,7 @@ from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 import tempfile
 import math
+import time
 
 class MIMITDataUpdater:
     """Downloads MIMIT data and converts it for the static web app"""
@@ -22,8 +23,10 @@ class MIMITDataUpdater:
         self.output_dir = Path(output_dir)
         
         # MIMIT data URLs
-        self.stations_url = "https://www.mise.gov.it/images/exportCSV/anagrafica_impianti_attivi.csv"
-        self.prices_url = "https://www.mise.gov.it/images/exportCSV/prezzo_alle_8.csv"
+        # Il dominio mise.gov.it è stato spostato su mimit.gov.it (301 redirect):
+        # usiamo direttamente il nuovo host per evitare timeout di connessione.
+        self.stations_url = "https://www.mimit.gov.it/images/exportCSV/anagrafica_impianti_attivi.csv"
+        self.prices_url = "https://www.mimit.gov.it/images/exportCSV/prezzo_alle_8.csv"
         
         # Output file
         self.data_js_file = self.output_dir / "data.js"
@@ -44,14 +47,37 @@ class MIMITDataUpdater:
         
         return distance
 
+    def _get_with_retries(self, url: str, description: str,
+                          attempts: int = 4, backoff_seconds: int = 15) -> requests.Response:
+        """GET con retry ed exponential backoff: i server MIMIT possono andare in timeout
+        occasionalmente dai runner GitHub Actions."""
+        headers = {
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppatoDistributori/1.0",
+            "Accept": "text/csv,text/plain,*/*",
+        }
+        last_error: Optional[Exception] = None
+        for attempt in range(1, attempts + 1):
+            try:
+                # (connect timeout, read timeout)
+                response = requests.get(url, headers=headers, timeout=(30, 180))
+                response.raise_for_status()
+                return response
+            except requests.RequestException as e:
+                last_error = e
+                if attempt < attempts:
+                    wait = backoff_seconds * (2 ** (attempt - 1))
+                    print(f"⚠️ Attempt {attempt}/{attempts} for {description} failed: {e}")
+                    print(f"⏳ Retrying in {wait}s...")
+                    time.sleep(wait)
+        raise last_error
+
     def download_csv(self, url: str, description: str) -> Optional[pd.DataFrame]:
         """Download and parse CSV from MIMIT"""
         print(f"📥 Downloading {description}...")
-        
+
         try:
-            response = requests.get(url, timeout=60)
-            response.raise_for_status()
-            
+            response = self._get_with_retries(url, description)
+
             print(f"Response size: {len(response.text)} characters")
             
             # Save to temporary file
