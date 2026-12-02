@@ -19,7 +19,11 @@ try {
     } else {
         git add data.js
         $stamp = (Get-Date).ToUniversalTime().ToString('yyyy-MM-dd HH:mm') + ' UTC'
-        git commit -m "🔄 Auto-update MIMIT data (local) - $stamp"
+        # Emoji via codepoint + file UTF-8 senza BOM: evita il mojibake di PowerShell 5.1
+        $msg = [char]::ConvertFromUtf32(0x1F504) + " Auto-update MIMIT data (local) - $stamp"
+        $msgFile = Join-Path $env:TEMP 'mimit_commit_msg.txt'
+        [System.IO.File]::WriteAllText($msgFile, $msg, (New-Object System.Text.UTF8Encoding($false)))
+        git commit -F $msgFile
         git push
         Write-Host "Commit e push completati."
     }
