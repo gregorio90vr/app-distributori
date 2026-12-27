@@ -10,11 +10,11 @@
  * - Creazione di opere derivate
  * 
  * Aggiornato automaticamente via GitHub Actions
- * Ultimo aggiornamento: 27/12/2026 09:26
+ * Ultimo aggiornamento: 27/12/2026 12:00
  * Totale stazioni: 21480
  */
 
-const DATA_TIMESTAMP = "27/12/2026 09:26";
+const DATA_TIMESTAMP = "27/12/2026 12:00";
 const DATA_SOURCE = "MIMIT - Ministero delle Imprese e del Made in Italy";
 const DATA_LICENSE = "Italian Open Data License v2.0 (IODL 2.0)";
 
@@ -269149,7 +269149,7 @@ function getCurrentTimestamp() {
 
 // Return data update timestamp
 function updateDataTimestamp() {
-    return "Dati aggiornati: 27/12/2026 09:26";
+    return "Dati aggiornati: 27/12/2026 12:00";
 }
 
 // Export for use in app.js
