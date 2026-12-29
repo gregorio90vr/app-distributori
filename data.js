@@ -10,11 +10,11 @@
  * - Creazione di opere derivate
  * 
  * Aggiornato automaticamente via GitHub Actions
- * Ultimo aggiornamento: 28/12/2026 12:00
- * Totale stazioni: 21477
+ * Ultimo aggiornamento: 29/12/2026 09:00
+ * Totale stazioni: 21471
  */
 
-const DATA_TIMESTAMP = "28/12/2026 12:00";
+const DATA_TIMESTAMP = "29/12/2026 09:00";
 const DATA_SOURCE = "MIMIT - Ministero delle Imprese e del Made in Italy";
 const DATA_LICENSE = "Italian Open Data License v2.0 (IODL 2.0)";
 
@@ -507,8 +507,8 @@ const realFuelStations = [
     "latitude": 35.499734,
     "longitude": 12.60667,
     "prices": {
-      "Benzina": 2.386,
-      "Gasolio": 2.596
+      "Benzina": 2.361,
+      "Gasolio": 2.58
     }
   },
   {
@@ -605,8 +605,8 @@ const realFuelStations = [
     "latitude": 37.12091,
     "longitude": 13.94729,
     "prices": {
-      "Benzina": 1.869,
-      "Gasolio": 2.129,
+      "Benzina": 1.859,
+      "Gasolio": 2.119,
       "GPL": 0.889
     }
   },
@@ -619,7 +619,7 @@ const realFuelStations = [
     "longitude": 13.291048234467336,
     "prices": {
       "Benzina": 1.848,
-      "Gasolio": 2.098
+      "Gasolio": 2.088
     }
   },
   {
@@ -886,8 +886,8 @@ const realFuelStations = [
     "latitude": 37.390393895042074,
     "longitude": 13.532240688800812,
     "prices": {
-      "Benzina": 1.879,
-      "Gasolio": 2.139,
+      "Benzina": 1.869,
+      "Gasolio": 2.129,
       "Diesel Premium": 2.509
     }
   },
@@ -1958,9 +1958,9 @@ const realFuelStations = [
     "latitude": 44.90359629631582,
     "longitude": 8.649230897426605,
     "prices": {
-      "Benzina": 1.859,
-      "Gasolio": 2.119,
-      "Diesel Premium": 2.319
+      "Benzina": 1.839,
+      "Gasolio": 2.089,
+      "Diesel Premium": 2.289
     }
   },
   {
@@ -2097,7 +2097,7 @@ const realFuelStations = [
     "latitude": 44.7691119616782,
     "longitude": 8.714392483234406,
     "prices": {
-      "Benzina": 1.819,
+      "Benzina": 1.839,
       "Gasolio": 2.079
     }
   },
@@ -3080,20 +3080,7 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.849,
       "Gasolio": 2.149,
-      "GPL": 0.829
-    }
-  },
-  {
-    "id": 38067,
-    "name": "NUOVA SIDAP S.R.L.",
-    "brand": "Tamoil",
-    "address": "Autostrada A26 (GE) VOLTRI-GRAVELLONA T., Km. 83,5, dir. EST - 15040, OCCIMIANO",
-    "latitude": 45.07534193410377,
-    "longitude": 8.510706421220675,
-    "prices": {
-      "Benzina": 1.994,
-      "Gasolio": 2.199,
-      "GPL": 0.949
+      "GPL": 0.819
     }
   },
   {
@@ -3518,7 +3505,7 @@ const realFuelStations = [
     "latitude": 44.73059481694771,
     "longitude": 8.849258404673478,
     "prices": {
-      "Benzina": 1.869,
+      "Benzina": 1.859,
       "Gasolio": 2.119
     }
   },
@@ -3542,8 +3529,8 @@ const realFuelStations = [
     "latitude": 44.6765962,
     "longitude": 8.6696417,
     "prices": {
-      "Benzina": 1.849,
-      "Gasolio": 2.109,
+      "Benzina": 1.869,
+      "Gasolio": 2.129,
       "Diesel Premium": 2.499
     }
   },
@@ -4649,7 +4636,7 @@ const realFuelStations = [
     "longitude": 13.523302186357691,
     "prices": {
       "Benzina": 1.819,
-      "Gasolio": 2.039
+      "Gasolio": 2.029
     }
   },
   {
@@ -4660,7 +4647,7 @@ const realFuelStations = [
     "latitude": 43.49973178605281,
     "longitude": 13.56174704127197,
     "prices": {
-      "Benzina": 1.859,
+      "Benzina": 1.849,
       "Gasolio": 2.099,
       "GPL": 0.889,
       "Diesel Premium": 2.359
@@ -4844,11 +4831,11 @@ const realFuelStations = [
     "latitude": 43.49710397113806,
     "longitude": 13.104385435581207,
     "prices": {
-      "Benzina": 1.799,
-      "Gasolio": 2.049,
+      "Benzina": 1.829,
+      "Gasolio": 2.079,
       "Metano": 2.299,
       "GPL": 0.859,
-      "Diesel Premium": 2.249
+      "Diesel Premium": 2.279
     }
   },
   {
@@ -5022,9 +5009,9 @@ const realFuelStations = [
     "latitude": 43.445664945081774,
     "longitude": 13.113803653734522,
     "prices": {
-      "Benzina": 1.799,
-      "Gasolio": 2.049,
-      "Diesel Premium": 2.249
+      "Benzina": 1.829,
+      "Gasolio": 2.079,
+      "Diesel Premium": 2.279
     }
   },
   {
@@ -6696,9 +6683,9 @@ const realFuelStations = [
     "latitude": 43.53476902786278,
     "longitude": 13.042685459919426,
     "prices": {
-      "Benzina": 1.879,
-      "Gasolio": 2.139,
-      "Diesel Premium": 2.389
+      "Benzina": 1.869,
+      "Gasolio": 2.109,
+      "Diesel Premium": 2.359
     }
   },
   {
@@ -7003,19 +6990,6 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.847,
       "Gasolio": 2.127
-    }
-  },
-  {
-    "id": 55816,
-    "name": "SPOSATO DOMENICO",
-    "brand": "Agip Eni",
-    "address": "XXVI FEBBRAIO 7 11100, AOSTA",
-    "latitude": 45.74051144194021,
-    "longitude": 7.3169635142196965,
-    "prices": {
-      "Benzina": 1.99,
-      "Gasolio": 2.19,
-      "Diesel Premium": 1.774
     }
   },
   {
@@ -9078,8 +9052,8 @@ const realFuelStations = [
     "latitude": 41.5865176,
     "longitude": 12.816987,
     "prices": {
-      "Benzina": 1.799,
-      "Gasolio": 2.069
+      "Benzina": 1.779,
+      "Gasolio": 2.049
     }
   },
   {
@@ -9090,8 +9064,8 @@ const realFuelStations = [
     "latitude": 42.02814,
     "longitude": 13.42556,
     "prices": {
-      "Benzina": 1.799,
-      "Gasolio": 2.069,
+      "Benzina": 1.779,
+      "Gasolio": 2.049,
       "GPL": 0.759
     }
   },
@@ -10236,7 +10210,7 @@ const realFuelStations = [
     "longitude": 12.5126,
     "prices": {
       "Benzina": 1.859,
-      "Gasolio": 2.119
+      "Gasolio": 2.099
     }
   },
   {
@@ -10381,8 +10355,8 @@ const realFuelStations = [
     "latitude": 42.00125001403318,
     "longitude": 13.606159687042238,
     "prices": {
-      "Benzina": 1.849,
-      "Gasolio": 2.099
+      "Benzina": 1.829,
+      "Gasolio": 2.059
     }
   },
   {
@@ -10672,6 +10646,20 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.899,
       "Gasolio": 2.179
+    }
+  },
+  {
+    "id": 47730,
+    "name": "PERINETTI AUTO S.R.L.",
+    "brand": "Pompe Bianche",
+    "address": "VIA ROMA KM. 12.450 SN 67059, TRASACCO",
+    "latitude": 41.96003293745031,
+    "longitude": 13.51137084140213,
+    "prices": {
+      "Benzina": 1.859,
+      "Gasolio": 2.119,
+      "GPL": 0.797,
+      "Diesel Premium": 2.119
     }
   },
   {
@@ -12061,18 +12049,6 @@ const realFuelStations = [
     }
   },
   {
-    "id": 62891,
-    "name": "AURORA GROUP S.R.L.S.",
-    "brand": "Pompe Bianche",
-    "address": "VIA DEL PRATO  11 52046, LUCIGNANO",
-    "latitude": 43.27259,
-    "longitude": 11.74599,
-    "prices": {
-      "Benzina": 2.125,
-      "Gasolio": 2.324
-    }
-  },
-  {
     "id": 41500,
     "name": "ENIMOOV S.P.A.",
     "brand": "Agip Eni",
@@ -12372,7 +12348,7 @@ const realFuelStations = [
     "longitude": 11.77504382837653,
     "prices": {
       "Benzina": 1.869,
-      "Gasolio": 2.119,
+      "Gasolio": 2.109,
       "Metano": 2.299,
       "GPL": 0.859
     }
@@ -13069,7 +13045,7 @@ const realFuelStations = [
     "longitude": 8.162483721971512,
     "prices": {
       "Benzina": 1.859,
-      "Gasolio": 2.099
+      "Gasolio": 2.129
     }
   },
   {
@@ -13390,7 +13366,7 @@ const realFuelStations = [
     "longitude": 8.2959852,
     "prices": {
       "Benzina": 1.859,
-      "Gasolio": 2.099
+      "Gasolio": 2.129
     }
   },
   {
@@ -13476,7 +13452,7 @@ const realFuelStations = [
     "longitude": 8.192056,
     "prices": {
       "Benzina": 1.859,
-      "Gasolio": 2.099
+      "Gasolio": 2.129
     }
   },
   {
@@ -13738,7 +13714,7 @@ const realFuelStations = [
     "longitude": 8.2849124,
     "prices": {
       "Benzina": 1.859,
-      "Gasolio": 2.099
+      "Gasolio": 2.129
     }
   },
   {
@@ -13946,7 +13922,7 @@ const realFuelStations = [
     "longitude": 8.346686804893476,
     "prices": {
       "Benzina": 1.859,
-      "Gasolio": 2.099
+      "Gasolio": 2.129
     }
   },
   {
@@ -14346,7 +14322,7 @@ const realFuelStations = [
     "longitude": 14.825047063789043,
     "prices": {
       "Benzina": 1.849,
-      "Gasolio": 2.099,
+      "Gasolio": 2.079,
       "GPL": 0.799,
       "Diesel Premium": 2.479
     }
@@ -14664,7 +14640,7 @@ const realFuelStations = [
     "latitude": 40.908048523426544,
     "longitude": 14.796711131930351,
     "prices": {
-      "Benzina": 1.829,
+      "Benzina": 1.839,
       "Gasolio": 2.089,
       "Diesel Premium": 2.289
     }
@@ -15330,7 +15306,7 @@ const realFuelStations = [
     "longitude": 15.200312565641507,
     "prices": {
       "Benzina": 1.855,
-      "Gasolio": 2.115
+      "Gasolio": 2.095
     }
   },
   {
@@ -15866,7 +15842,7 @@ const realFuelStations = [
     "longitude": 14.804164320230484,
     "prices": {
       "Benzina": 1.869,
-      "Gasolio": 2.149
+      "Gasolio": 2.129
     }
   },
   {
@@ -16291,8 +16267,8 @@ const realFuelStations = [
     "latitude": 40.85395646020643,
     "longitude": 14.87045340736075,
     "prices": {
-      "Benzina": 1.899,
-      "Gasolio": 2.169,
+      "Benzina": 1.879,
+      "Gasolio": 2.129,
       "Diesel Premium": 2.369
     }
   },
@@ -18810,8 +18786,8 @@ const realFuelStations = [
     "latitude": 40.89328626981995,
     "longitude": 17.16028779745102,
     "prices": {
-      "Benzina": 1.879,
-      "Gasolio": 2.129
+      "Benzina": 1.859,
+      "Gasolio": 2.099
     }
   },
   {
@@ -20173,9 +20149,9 @@ const realFuelStations = [
     "latitude": 40.94463503381663,
     "longitude": 17.30521023273468,
     "prices": {
-      "Benzina": 1.88,
-      "Gasolio": 2.14,
-      "Diesel Premium": 2.24
+      "Benzina": 1.87,
+      "Gasolio": 2.13,
+      "Diesel Premium": 2.23
     }
   },
   {
@@ -20758,8 +20734,8 @@ const realFuelStations = [
     "longitude": 16.48750126361847,
     "prices": {
       "Benzina": 1.859,
-      "Gasolio": 2.129,
-      "Diesel Premium": 2.329
+      "Gasolio": 2.119,
+      "Diesel Premium": 2.319
     }
   },
   {
@@ -22261,8 +22237,8 @@ const realFuelStations = [
     "latitude": 45.64542076938716,
     "longitude": 9.509343504476874,
     "prices": {
-      "Benzina": 1.857,
-      "Gasolio": 2.088
+      "Benzina": 1.875,
+      "Gasolio": 2.077
     }
   },
   {
@@ -22274,7 +22250,7 @@ const realFuelStations = [
     "longitude": 9.542348831892014,
     "prices": {
       "Benzina": 1.838,
-      "Gasolio": 2.098
+      "Gasolio": 2.108
     }
   },
   {
@@ -22928,10 +22904,10 @@ const realFuelStations = [
     "longitude": 9.960627257823944,
     "prices": {
       "Benzina": 1.869,
-      "Gasolio": 2.169,
+      "Gasolio": 2.119,
       "Metano": 1.999,
       "GPL": 0.899,
-      "Diesel Premium": 2.269
+      "Diesel Premium": 2.219
     }
   },
   {
@@ -22943,7 +22919,7 @@ const realFuelStations = [
     "longitude": 9.934443533420563,
     "prices": {
       "Benzina": 1.849,
-      "Gasolio": 2.119
+      "Gasolio": 2.099
     }
   },
   {
@@ -23281,7 +23257,7 @@ const realFuelStations = [
     "longitude": 9.606321071441654,
     "prices": {
       "Benzina": 1.825,
-      "Gasolio": 2.099
+      "Gasolio": 2.095
     }
   },
   {
@@ -23292,11 +23268,11 @@ const realFuelStations = [
     "latitude": 45.64649670011112,
     "longitude": 9.616631269454956,
     "prices": {
-      "Benzina": 1.875,
-      "Gasolio": 2.135,
+      "Benzina": 1.879,
+      "Gasolio": 2.139,
       "Metano": 2.199,
       "GPL": 0.879,
-      "Diesel Premium": 2.305
+      "Diesel Premium": 2.309
     }
   },
   {
@@ -23395,7 +23371,7 @@ const realFuelStations = [
     "longitude": 9.812741195106502,
     "prices": {
       "Benzina": 1.825,
-      "Gasolio": 2.07,
+      "Gasolio": 2.065,
       "Metano": 2.245,
       "GPL": 0.865
     }
@@ -23594,9 +23570,9 @@ const realFuelStations = [
     "latitude": 45.6720384,
     "longitude": 9.7091584,
     "prices": {
-      "Benzina": 1.849,
-      "Gasolio": 2.109,
-      "Diesel Premium": 2.409
+      "Benzina": 1.859,
+      "Gasolio": 2.119,
+      "Diesel Premium": 2.419
     }
   },
   {
@@ -23837,10 +23813,10 @@ const realFuelStations = [
     "latitude": 45.476624543321975,
     "longitude": 9.618401527404785,
     "prices": {
-      "Benzina": 1.889,
-      "Gasolio": 2.099,
+      "Benzina": 1.8,
+      "Gasolio": 2.109,
       "GPL": 0.949,
-      "Diesel Premium": 2.199
+      "Diesel Premium": 2.209
     }
   },
   {
@@ -24227,8 +24203,8 @@ const realFuelStations = [
     "latitude": 45.69084381775606,
     "longitude": 9.562004226389263,
     "prices": {
-      "Benzina": 1.839,
-      "Gasolio": 2.139
+      "Benzina": 1.829,
+      "Gasolio": 2.129
     }
   },
   {
@@ -24648,9 +24624,9 @@ const realFuelStations = [
     "longitude": 9.71757389980197,
     "prices": {
       "Benzina": 1.849,
-      "Gasolio": 2.139,
+      "Gasolio": 2.129,
       "GPL": 0.849,
-      "Diesel Premium": 2.339
+      "Diesel Premium": 2.329
     }
   },
   {
@@ -26523,9 +26499,9 @@ const realFuelStations = [
     "latitude": 46.1594151,
     "longitude": 12.2382489,
     "prices": {
-      "Benzina": 1.88,
-      "Gasolio": 2.14,
-      "Diesel Premium": 2.24
+      "Benzina": 1.87,
+      "Gasolio": 2.13,
+      "Diesel Premium": 2.23
     }
   },
   {
@@ -29265,6 +29241,19 @@ const realFuelStations = [
     }
   },
   {
+    "id": 57812,
+    "name": "CELLI GIULIANO S.R.L.",
+    "brand": "Gep carburanti",
+    "address": "Via Emilia 82  40011, ANZOLA DELL'EMILIA",
+    "latitude": 44.54153,
+    "longitude": 11.20509,
+    "prices": {
+      "Benzina": 1.819,
+      "Gasolio": 2.099,
+      "GPL": 0.859
+    }
+  },
+  {
     "id": 43833,
     "name": "SOCIETA' AZIENDA IMPORTAZIONE CARBURANTI AFFINI -*S.A.I.C.A. - A RESPONSABILITA' LIMITATA",
     "brand": "Api-Ip",
@@ -29320,7 +29309,7 @@ const realFuelStations = [
     "latitude": 44.61467085417792,
     "longitude": 11.369521245360374,
     "prices": {
-      "Benzina": 1.798,
+      "Benzina": 1.789,
       "Gasolio": 2.055,
       "Metano": 2.198,
       "GPL": 0.859
@@ -30748,7 +30737,7 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.899,
       "Gasolio": 2.139,
-      "Metano": 2.037,
+      "Metano": 2.017,
       "Diesel Premium": 2.149
     }
   },
@@ -31683,7 +31672,7 @@ const realFuelStations = [
     "longitude": 11.630589365959167,
     "prices": {
       "Benzina": 1.818,
-      "Gasolio": 2.058
+      "Gasolio": 2.048
     }
   },
   {
@@ -32203,7 +32192,7 @@ const realFuelStations = [
     "longitude": 11.615435190074095,
     "prices": {
       "Benzina": 1.828,
-      "Gasolio": 2.088,
+      "Gasolio": 2.078,
       "GPL": 0.808
     }
   },
@@ -34405,8 +34394,8 @@ const realFuelStations = [
     "latitude": 40.82152845986678,
     "longitude": 17.412798315309487,
     "prices": {
-      "Benzina": 1.889,
-      "Gasolio": 2.099,
+      "Benzina": 1.899,
+      "Gasolio": 2.119,
       "GPL": 0.819
     }
   },
@@ -34469,7 +34458,7 @@ const realFuelStations = [
     "longitude": 17.40963803865766,
     "prices": {
       "Benzina": 1.887,
-      "Gasolio": 2.089
+      "Gasolio": 2.077
     }
   },
   {
@@ -36016,7 +36005,7 @@ const realFuelStations = [
     "longitude": 10.3329096,
     "prices": {
       "Benzina": 1.819,
-      "Gasolio": 2.079,
+      "Gasolio": 2.069,
       "Metano": 2.299,
       "GPL": 0.779
     }
@@ -37054,7 +37043,7 @@ const realFuelStations = [
     "longitude": 10.428421944379807,
     "prices": {
       "Benzina": 1.796,
-      "Gasolio": 1.996,
+      "Gasolio": 2.026,
       "Metano": 1.788
     }
   },
@@ -37192,8 +37181,8 @@ const realFuelStations = [
     "latitude": 45.366350826663876,
     "longitude": 10.439481023313503,
     "prices": {
-      "Benzina": 1.88,
-      "Gasolio": 2.14,
+      "Benzina": 1.87,
+      "Gasolio": 2.13,
       "Diesel Premium": 2.24
     }
   },
@@ -37417,7 +37406,7 @@ const realFuelStations = [
     "longitude": 9.98499110341072,
     "prices": {
       "Benzina": 1.889,
-      "Gasolio": 2.129,
+      "Gasolio": 2.119,
       "GPL": 0.849,
       "Diesel Premium": 2.569
     }
@@ -37507,10 +37496,10 @@ const realFuelStations = [
     "latitude": 45.579523211291914,
     "longitude": 10.178110152482986,
     "prices": {
-      "Benzina": 1.879,
-      "Gasolio": 2.139,
+      "Benzina": 1.875,
+      "Gasolio": 2.135,
       "GPL": 0.829,
-      "Diesel Premium": 2.259
+      "Diesel Premium": 2.255
     }
   },
   {
@@ -38546,7 +38535,7 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.819,
       "Gasolio": 2.059,
-      "Diesel Premium": 2.439
+      "Diesel Premium": 2.359
     }
   },
   {
@@ -40198,11 +40187,11 @@ const realFuelStations = [
     "latitude": 45.575378293362384,
     "longitude": 10.071242898702621,
     "prices": {
-      "Benzina": 1.885,
-      "Gasolio": 2.145,
+      "Benzina": 1.875,
+      "Gasolio": 2.135,
       "Metano": 2.179,
       "GPL": 0.829,
-      "Diesel Premium": 2.245
+      "Diesel Premium": 2.235
     }
   },
   {
@@ -40715,10 +40704,10 @@ const realFuelStations = [
     "latitude": 45.48743696697237,
     "longitude": 10.30344307422638,
     "prices": {
-      "Benzina": 1.922,
-      "Gasolio": 2.142,
+      "Benzina": 1.902,
+      "Gasolio": 2.122,
       "GPL": 0.949,
-      "Diesel Premium": 2.342
+      "Diesel Premium": 2.322
     }
   },
   {
@@ -42403,7 +42392,7 @@ const realFuelStations = [
     "longitude": 16.243940591812134,
     "prices": {
       "Benzina": 1.879,
-      "Gasolio": 2.139
+      "Gasolio": 2.129
     }
   },
   {
@@ -42786,7 +42775,7 @@ const realFuelStations = [
     "longitude": 16.07494096221925,
     "prices": {
       "Benzina": 1.859,
-      "Gasolio": 2.119,
+      "Gasolio": 2.109,
       "GPL": 0.799
     }
   },
@@ -43665,6 +43654,19 @@ const realFuelStations = [
     }
   },
   {
+    "id": 45603,
+    "name": "ZDRAVA ARJAN",
+    "brand": "Q8",
+    "address": "VIA DANTE 18 39031, BRUNICO",
+    "latitude": 46.79793578618181,
+    "longitude": 11.946831941604614,
+    "prices": {
+      "Benzina": 1.879,
+      "Gasolio": 2.129,
+      "Diesel Premium": 2.499
+    }
+  },
+  {
     "id": 50274,
     "name": "OBERHAUSER MARKUS",
     "brand": "Agip Eni",
@@ -44201,7 +44203,7 @@ const realFuelStations = [
     "longitude": 11.171120889801955,
     "prices": {
       "Benzina": 1.909,
-      "Gasolio": 2.159,
+      "Gasolio": 2.149,
       "Diesel Premium": 2.199
     }
   },
@@ -44250,7 +44252,7 @@ const realFuelStations = [
     "longitude": 10.539409906745924,
     "prices": {
       "Benzina": 1.909,
-      "Gasolio": 2.159,
+      "Gasolio": 2.149,
       "Diesel Premium": 2.199
     }
   },
@@ -44403,7 +44405,7 @@ const realFuelStations = [
     "longitude": 11.212681782864365,
     "prices": {
       "Benzina": 1.909,
-      "Gasolio": 2.159
+      "Gasolio": 2.149
     }
   },
   {
@@ -44479,7 +44481,7 @@ const realFuelStations = [
     "longitude": 11.433820500969887,
     "prices": {
       "Benzina": 1.909,
-      "Gasolio": 2.159
+      "Gasolio": 2.149
     }
   },
   {
@@ -44617,7 +44619,7 @@ const realFuelStations = [
     "longitude": 11.45052932202816,
     "prices": {
       "Benzina": 1.909,
-      "Gasolio": 2.159
+      "Gasolio": 2.149
     }
   },
   {
@@ -44755,7 +44757,7 @@ const realFuelStations = [
     "longitude": 11.229740145997994,
     "prices": {
       "Benzina": 1.909,
-      "Gasolio": 2.159,
+      "Gasolio": 2.149,
       "Diesel Premium": 2.199
     }
   },
@@ -44843,7 +44845,7 @@ const realFuelStations = [
     "longitude": 10.902877314596935,
     "prices": {
       "Benzina": 1.909,
-      "Gasolio": 2.159
+      "Gasolio": 2.149
     }
   },
   {
@@ -44921,7 +44923,7 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.878,
       "Gasolio": 2.158,
-      "GPL": 0.879,
+      "GPL": 0.869,
       "Diesel Premium": 2.158
     }
   },
@@ -44933,8 +44935,8 @@ const realFuelStations = [
     "latitude": 46.34469039723465,
     "longitude": 11.250060221426338,
     "prices": {
-      "Benzina": 1.879,
-      "Gasolio": 2.129
+      "Benzina": 1.869,
+      "Gasolio": 2.119
     }
   },
   {
@@ -44981,9 +44983,9 @@ const realFuelStations = [
     "latitude": 46.328799139680804,
     "longitude": 11.376895308494568,
     "prices": {
-      "Benzina": 1.849,
-      "Gasolio": 2.139,
-      "Diesel Premium": 2.139
+      "Benzina": 1.859,
+      "Gasolio": 2.149,
+      "Diesel Premium": 2.149
     }
   },
   {
@@ -44995,7 +44997,7 @@ const realFuelStations = [
     "longitude": 11.001175992893536,
     "prices": {
       "Benzina": 1.909,
-      "Gasolio": 2.159
+      "Gasolio": 2.149
     }
   },
   {
@@ -45083,7 +45085,7 @@ const realFuelStations = [
     "longitude": 11.637813023548688,
     "prices": {
       "Benzina": 1.909,
-      "Gasolio": 2.159,
+      "Gasolio": 2.149,
       "Diesel Premium": 2.199
     }
   },
@@ -45120,7 +45122,9 @@ const realFuelStations = [
     "latitude": 46.73310546073396,
     "longitude": 11.64954226714898,
     "prices": {
-      "Benzina": 1.879
+      "Benzina": 1.879,
+      "Gasolio": 2.149,
+      "Diesel Premium": 2.499
     }
   },
   {
@@ -45170,7 +45174,7 @@ const realFuelStations = [
     "longitude": 11.435986284655769,
     "prices": {
       "Benzina": 1.909,
-      "Gasolio": 2.159
+      "Gasolio": 2.149
     }
   },
   {
@@ -46143,8 +46147,8 @@ const realFuelStations = [
     "latitude": 38.99373089023428,
     "longitude": 8.992648652803837,
     "prices": {
-      "Benzina": 1.869,
-      "Gasolio": 2.129,
+      "Benzina": 1.839,
+      "Gasolio": 2.099,
       "Diesel Premium": 2.23
     }
   },
@@ -47219,7 +47223,7 @@ const realFuelStations = [
     "latitude": 41.9583015,
     "longitude": 15.0388259,
     "prices": {
-      "Benzina": 1.889,
+      "Benzina": 1.849,
       "Gasolio": 2.099
     }
   },
@@ -47319,7 +47323,7 @@ const realFuelStations = [
     "longitude": 14.71799835562706,
     "prices": {
       "Benzina": 1.899,
-      "Gasolio": 2.149
+      "Gasolio": 2.099
     }
   },
   {
@@ -47454,8 +47458,8 @@ const realFuelStations = [
     "latitude": 41.79715366465477,
     "longitude": 14.911605566740036,
     "prices": {
-      "Benzina": 1.879,
-      "Gasolio": 2.159
+      "Benzina": 1.869,
+      "Gasolio": 2.129
     }
   },
   {
@@ -47814,8 +47818,8 @@ const realFuelStations = [
     "longitude": 15.016989399119552,
     "prices": {
       "Benzina": 1.879,
-      "Gasolio": 2.139,
-      "Diesel Premium": 2.239
+      "Gasolio": 2.129,
+      "Diesel Premium": 2.229
     }
   },
   {
@@ -48192,7 +48196,7 @@ const realFuelStations = [
     "longitude": 14.33945318885014,
     "prices": {
       "Benzina": 1.889,
-      "Gasolio": 2.169,
+      "Gasolio": 2.149,
       "Diesel Premium": 2.519
     }
   },
@@ -49580,7 +49584,7 @@ const realFuelStations = [
     "longitude": 13.949664831161499,
     "prices": {
       "Benzina": 1.809,
-      "Gasolio": 2.059,
+      "Gasolio": 2.029,
       "GPL": 0.788
     }
   },
@@ -49828,8 +49832,8 @@ const realFuelStations = [
     "latitude": 41.4633578045261,
     "longitude": 14.17128100991249,
     "prices": {
-      "Benzina": 1.869,
-      "Gasolio": 2.069
+      "Benzina": 1.879,
+      "Gasolio": 2.089
     }
   },
   {
@@ -50332,11 +50336,11 @@ const realFuelStations = [
     "latitude": 41.0431516,
     "longitude": 14.3979491,
     "prices": {
-      "Benzina": 1.799,
-      "Gasolio": 2.059,
-      "Metano": 1.659,
-      "GPL": 0.76,
-      "Diesel Premium": 2.159
+      "Benzina": 1.819,
+      "Gasolio": 2.09,
+      "Metano": 2.099,
+      "GPL": 0.799,
+      "Diesel Premium": 2.19
     }
   },
   {
@@ -50434,9 +50438,9 @@ const realFuelStations = [
     "latitude": 41.03726769989665,
     "longitude": 14.278267544705159,
     "prices": {
-      "Benzina": 1.849,
-      "Gasolio": 2.059,
-      "Diesel Premium": 2.259
+      "Benzina": 1.839,
+      "Gasolio": 2.049,
+      "Diesel Premium": 2.249
     }
   },
   {
@@ -50858,7 +50862,7 @@ const realFuelStations = [
     "latitude": 41.34710681772232,
     "longitude": 14.365694224834442,
     "prices": {
-      "Benzina": 1.849,
+      "Benzina": 1.839,
       "Gasolio": 2.099,
       "Diesel Premium": 2.299
     }
@@ -51030,8 +51034,8 @@ const realFuelStations = [
     "latitude": 41.43629,
     "longitude": 14.18672,
     "prices": {
-      "Benzina": 1.869,
-      "Gasolio": 2.069
+      "Benzina": 1.879,
+      "Gasolio": 2.089
     }
   },
   {
@@ -51588,8 +51592,8 @@ const realFuelStations = [
     "latitude": 40.962898817910144,
     "longitude": 14.262544512748718,
     "prices": {
-      "Benzina": 1.829,
-      "Gasolio": 2.099
+      "Benzina": 1.839,
+      "Gasolio": 2.079
     }
   },
   {
@@ -51851,7 +51855,7 @@ const realFuelStations = [
     "longitude": 13.910317399388331,
     "prices": {
       "Benzina": 1.899,
-      "Gasolio": 2.189
+      "Gasolio": 2.129
     }
   },
   {
@@ -52100,7 +52104,7 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.879,
       "Gasolio": 2.159,
-      "GPL": 0.889
+      "GPL": 0.899
     }
   },
   {
@@ -53029,8 +53033,8 @@ const realFuelStations = [
     "latitude": 41.9018686,
     "longitude": 12.4495334,
     "prices": {
-      "Benzina": 1.794,
-      "Gasolio": 2.054
+      "Benzina": 1.784,
+      "Gasolio": 2.049
     }
   },
   {
@@ -53232,7 +53236,7 @@ const realFuelStations = [
     "longitude": 14.16683185516359,
     "prices": {
       "Benzina": 1.849,
-      "Gasolio": 2.119
+      "Gasolio": 2.109
     }
   },
   {
@@ -53255,8 +53259,8 @@ const realFuelStations = [
     "latitude": 42.3498742,
     "longitude": 14.136713,
     "prices": {
-      "Benzina": 1.794,
-      "Gasolio": 2.054
+      "Benzina": 1.784,
+      "Gasolio": 2.049
     }
   },
   {
@@ -53732,7 +53736,7 @@ const realFuelStations = [
     "longitude": 14.2585172,
     "prices": {
       "Benzina": 1.869,
-      "Gasolio": 2.137
+      "Gasolio": 2.129
     }
   },
   {
@@ -54259,7 +54263,7 @@ const realFuelStations = [
     "longitude": 14.588527842397298,
     "prices": {
       "Benzina": 1.849,
-      "Gasolio": 2.109
+      "Gasolio": 2.099
     }
   },
   {
@@ -54635,7 +54639,7 @@ const realFuelStations = [
     "latitude": 42.10962318512206,
     "longitude": 14.565018564462662,
     "prices": {
-      "Benzina": 1.898,
+      "Benzina": 1.888,
       "Gasolio": 2.158
     }
   },
@@ -54733,7 +54737,7 @@ const realFuelStations = [
     "latitude": 42.199835592582275,
     "longitude": 14.56280305981636,
     "prices": {
-      "Benzina": 1.869,
+      "Benzina": 1.868,
       "Gasolio": 2.129,
       "GPL": 0.958,
       "Diesel Premium": 2.498
@@ -55337,7 +55341,7 @@ const realFuelStations = [
     "latitude": 37.40514193068497,
     "longitude": 13.880796432495117,
     "prices": {
-      "Benzina": 1.875,
+      "Benzina": 1.859,
       "Gasolio": 2.129,
       "GPL": 0.899
     }
@@ -55724,8 +55728,8 @@ const realFuelStations = [
     "latitude": 37.47060860181344,
     "longitude": 13.737222117552376,
     "prices": {
-      "Benzina": 2.089,
-      "Gasolio": 2.199
+      "Benzina": 2.049,
+      "Gasolio": 2.189
     }
   },
   {
@@ -57700,8 +57704,8 @@ const realFuelStations = [
     "longitude": 7.558678075432113,
     "prices": {
       "Benzina": 1.849,
-      "Gasolio": 2.139,
-      "Diesel Premium": 2.139
+      "Gasolio": 2.129,
+      "Diesel Premium": 2.129
     }
   },
   {
@@ -60058,7 +60062,7 @@ const realFuelStations = [
       "Benzina": 1.929,
       "Gasolio": 2.199,
       "Metano": 1.999,
-      "GPL": 0.889
+      "GPL": 0.936
     }
   },
   {
@@ -63853,7 +63857,7 @@ const realFuelStations = [
     "latitude": 39.760914,
     "longitude": 16.462124,
     "prices": {
-      "Benzina": 1.849,
+      "Benzina": 1.829,
       "Gasolio": 2.119,
       "GPL": 0.86
     }
@@ -64004,8 +64008,8 @@ const realFuelStations = [
     "latitude": 39.821861,
     "longitude": 16.194936,
     "prices": {
-      "Benzina": 1.869,
-      "Gasolio": 2.129
+      "Benzina": 1.849,
+      "Gasolio": 2.119
     }
   },
   {
@@ -64118,7 +64122,7 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.875,
       "Gasolio": 2.135,
-      "Diesel Premium": 2.235
+      "Diesel Premium": 2.445
     }
   },
   {
@@ -64156,9 +64160,9 @@ const realFuelStations = [
     "latitude": 39.5984203,
     "longitude": 16.6398491,
     "prices": {
-      "Benzina": 1.879,
+      "Benzina": 1.899,
       "Gasolio": 2.149,
-      "Diesel Premium": 2.379
+      "Diesel Premium": 2.349
     }
   },
   {
@@ -64358,7 +64362,7 @@ const realFuelStations = [
     "longitude": 16.516603278581815,
     "prices": {
       "Benzina": 1.869,
-      "Gasolio": 2.129,
+      "Gasolio": 2.119,
       "GPL": 0.819
     }
   },
@@ -64769,7 +64773,7 @@ const realFuelStations = [
     "longitude": 16.156366990074176,
     "prices": {
       "Benzina": 1.836,
-      "Gasolio": 2.137
+      "Gasolio": 2.127
     }
   },
   {
@@ -65493,8 +65497,8 @@ const realFuelStations = [
     "latitude": 39.8927562,
     "longitude": 15.7834828,
     "prices": {
-      "Benzina": 1.884,
-      "Gasolio": 2.144
+      "Benzina": 1.854,
+      "Gasolio": 2.134
     }
   },
   {
@@ -66268,8 +66272,8 @@ const realFuelStations = [
     "latitude": 39.12848601921943,
     "longitude": 16.301363334059715,
     "prices": {
-      "Benzina": 1.899,
-      "Gasolio": 2.139
+      "Benzina": 1.919,
+      "Gasolio": 2.169
     }
   },
   {
@@ -67079,8 +67083,8 @@ const realFuelStations = [
     "latitude": 37.66029872601433,
     "longitude": 14.837605320098874,
     "prices": {
-      "Benzina": 1.889,
-      "Gasolio": 2.149
+      "Benzina": 1.879,
+      "Gasolio": 2.139
     }
   },
   {
@@ -67414,7 +67418,7 @@ const realFuelStations = [
     "longitude": 14.859196543693542,
     "prices": {
       "Benzina": 1.799,
-      "Gasolio": 2.089
+      "Gasolio": 2.069
     }
   },
   {
@@ -67889,7 +67893,7 @@ const realFuelStations = [
     "longitude": 15.035391235320915,
     "prices": {
       "Benzina": 1.829,
-      "Gasolio": 2.089
+      "Gasolio": 2.079
     }
   },
   {
@@ -67901,7 +67905,7 @@ const realFuelStations = [
     "longitude": 15.035391235320915,
     "prices": {
       "Benzina": 1.829,
-      "Gasolio": 2.089
+      "Gasolio": 2.079
     }
   },
   {
@@ -68514,7 +68518,7 @@ const realFuelStations = [
     "longitude": 15.088921785354614,
     "prices": {
       "Benzina": 1.989,
-      "Gasolio": 2.315
+      "Gasolio": 2.299
     }
   },
   {
@@ -69512,8 +69516,8 @@ const realFuelStations = [
     "latitude": 37.73715384069195,
     "longitude": 15.204209519930648,
     "prices": {
-      "Benzina": 1.849,
-      "Gasolio": 2.119
+      "Benzina": 1.839,
+      "Gasolio": 2.089
     }
   },
   {
@@ -69710,7 +69714,7 @@ const realFuelStations = [
     "latitude": 37.30998261819935,
     "longitude": 14.659935235977173,
     "prices": {
-      "Benzina": 1.869,
+      "Benzina": 1.859,
       "Gasolio": 2.099,
       "Diesel Premium": 2.299
     }
@@ -70953,8 +70957,8 @@ const realFuelStations = [
     "latitude": 37.561057,
     "longitude": 15.077686,
     "prices": {
-      "Benzina": 1.829,
-      "Gasolio": 2.079
+      "Benzina": 1.809,
+      "Gasolio": 2.069
     }
   },
   {
@@ -71375,8 +71379,8 @@ const realFuelStations = [
     "latitude": 37.68412174806056,
     "longitude": 15.103749632835388,
     "prices": {
-      "Benzina": 1.829,
-      "Gasolio": 2.099
+      "Benzina": 1.849,
+      "Gasolio": 2.129
     }
   },
   {
@@ -71463,8 +71467,8 @@ const realFuelStations = [
     "longitude": 16.84241,
     "prices": {
       "Benzina": 1.819,
-      "Gasolio": 2.129,
-      "Diesel Premium": 2.329
+      "Gasolio": 2.119,
+      "Diesel Premium": 2.319
     }
   },
   {
@@ -72035,8 +72039,8 @@ const realFuelStations = [
     "latitude": 38.92851754074639,
     "longitude": 16.361171407192987,
     "prices": {
-      "Benzina": 1.844,
-      "Gasolio": 2.134
+      "Benzina": 1.847,
+      "Gasolio": 2.117
     }
   },
   {
@@ -72306,8 +72310,8 @@ const realFuelStations = [
     "latitude": 38.927745525232055,
     "longitude": 16.226602792739868,
     "prices": {
-      "Benzina": 1.879,
-      "Gasolio": 2.139
+      "Benzina": 1.869,
+      "Gasolio": 2.129
     }
   },
   {
@@ -73484,8 +73488,8 @@ const realFuelStations = [
     "latitude": 37.52306033502965,
     "longitude": 14.305916563449955,
     "prices": {
-      "Benzina": 1.879,
-      "Gasolio": 2.139
+      "Benzina": 1.869,
+      "Gasolio": 2.129
     }
   },
   {
@@ -74782,9 +74786,9 @@ const realFuelStations = [
     "latitude": 44.050156115279066,
     "longitude": 12.014635098995038,
     "prices": {
-      "Benzina": 1.849,
+      "Benzina": 1.855,
       "Gasolio": 2.079,
-      "GPL": 0.835
+      "GPL": 0.847
     }
   },
   {
@@ -76033,9 +76037,9 @@ const realFuelStations = [
     "latitude": 44.61214228906654,
     "longitude": 11.836469728837601,
     "prices": {
-      "Benzina": 1.879,
-      "Gasolio": 2.139,
-      "Diesel Premium": 2.339
+      "Benzina": 1.869,
+      "Gasolio": 2.129,
+      "Diesel Premium": 2.329
     }
   },
   {
@@ -77277,7 +77281,7 @@ const realFuelStations = [
     "longitude": 11.5893539,
     "prices": {
       "Benzina": 1.899,
-      "Gasolio": 2.139,
+      "Gasolio": 2.099,
       "Metano": 2.199,
       "Diesel Premium": 2.269
     }
@@ -77330,8 +77334,8 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.899,
       "Gasolio": 2.179,
-      "Metano": 2.199,
-      "GPL": 0.949
+      "Metano": 2.149,
+      "GPL": 0.899
     }
   },
   {
@@ -77620,7 +77624,7 @@ const realFuelStations = [
     "longitude": 11.923917528419494,
     "prices": {
       "Benzina": 1.819,
-      "Gasolio": 2.099,
+      "Gasolio": 2.079,
       "Metano": 2.079,
       "GPL": 0.814
     }
@@ -78101,7 +78105,7 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.898,
       "Gasolio": 2.198,
-      "GPL": 0.969,
+      "GPL": 0.968,
       "Diesel Premium": 2.088
     }
   },
@@ -78965,9 +78969,9 @@ const realFuelStations = [
     "latitude": 41.421233191322465,
     "longitude": 15.525899827480316,
     "prices": {
-      "Benzina": 1.939,
-      "Gasolio": 2.179,
-      "Diesel Premium": 2.379
+      "Benzina": 1.929,
+      "Gasolio": 2.169,
+      "Diesel Premium": 2.369
     }
   },
   {
@@ -79638,8 +79642,8 @@ const realFuelStations = [
     "latitude": 41.63713352215858,
     "longitude": 15.92705824183372,
     "prices": {
-      "Gasolio": 2.159,
-      "Diesel Premium": 2.259
+      "Gasolio": 2.099,
+      "Diesel Premium": 2.199
     }
   },
   {
@@ -81013,8 +81017,8 @@ const realFuelStations = [
     "latitude": 43.854321200453725,
     "longitude": 11.156579856714643,
     "prices": {
-      "Benzina": 1.816,
-      "Gasolio": 2.096
+      "Benzina": 1.806,
+      "Gasolio": 2.086
     }
   },
   {
@@ -81252,7 +81256,7 @@ const realFuelStations = [
     "longitude": 10.989393889904022,
     "prices": {
       "Benzina": 1.859,
-      "Gasolio": 2.129,
+      "Gasolio": 2.119,
       "GPL": 0.839
     }
   },
@@ -81428,9 +81432,9 @@ const realFuelStations = [
     "latitude": 43.71991590710714,
     "longitude": 10.96534252166748,
     "prices": {
-      "Benzina": 1.867,
-      "Gasolio": 2.127,
-      "Diesel Premium": 2.277
+      "Benzina": 1.929,
+      "Gasolio": 2.189,
+      "Diesel Premium": 2.339
     }
   },
   {
@@ -81569,7 +81573,7 @@ const realFuelStations = [
     "longitude": 10.961112678050995,
     "prices": {
       "Benzina": 1.869,
-      "Gasolio": 2.129,
+      "Gasolio": 2.119,
       "Metano": 2.349,
       "GPL": 0.849
     }
@@ -82114,8 +82118,8 @@ const realFuelStations = [
     "latitude": 43.77388183344993,
     "longitude": 11.216896139950563,
     "prices": {
-      "Benzina": 1.849,
-      "Gasolio": 2.099
+      "Benzina": 1.857,
+      "Gasolio": 2.097
     }
   },
   {
@@ -83091,9 +83095,9 @@ const realFuelStations = [
     "latitude": 43.79384977691213,
     "longitude": 11.187198758125305,
     "prices": {
-      "Benzina": 1.88,
-      "Gasolio": 2.139,
-      "Diesel Premium": 2.239
+      "Benzina": 1.87,
+      "Gasolio": 2.129,
+      "Diesel Premium": 2.229
     }
   },
   {
@@ -83931,7 +83935,7 @@ const realFuelStations = [
     "longitude": 11.221677213907242,
     "prices": {
       "Benzina": 1.869,
-      "Gasolio": 2.129,
+      "Gasolio": 2.119,
       "Diesel Premium": 2.429
     }
   },
@@ -84154,7 +84158,7 @@ const realFuelStations = [
     "longitude": 11.33737564086914,
     "prices": {
       "Benzina": 1.869,
-      "Gasolio": 2.129
+      "Gasolio": 2.119
     }
   },
   {
@@ -84165,8 +84169,8 @@ const realFuelStations = [
     "latitude": 43.9633332,
     "longitude": 11.3388211,
     "prices": {
-      "Benzina": 1.859,
-      "Gasolio": 2.119,
+      "Benzina": 1.849,
+      "Gasolio": 2.099,
       "Metano": 2.199,
       "GPL": 0.844
     }
@@ -85533,7 +85537,7 @@ const realFuelStations = [
     "latitude": 43.241994,
     "longitude": 13.693521,
     "prices": {
-      "Benzina": 1.859,
+      "Benzina": 1.849,
       "Gasolio": 2.099,
       "Metano": 2.299,
       "GPL": 0.879
@@ -85548,7 +85552,7 @@ const realFuelStations = [
     "longitude": 13.732271128836032,
     "prices": {
       "Benzina": 1.836,
-      "Gasolio": 2.108
+      "Gasolio": 2.098
     }
   },
   {
@@ -87974,8 +87978,8 @@ const realFuelStations = [
     "latitude": 41.6908316302171,
     "longitude": 13.68172129919583,
     "prices": {
-      "Benzina": 1.869,
-      "Gasolio": 2.129
+      "Benzina": 1.839,
+      "Gasolio": 2.109
     }
   },
   {
@@ -88923,7 +88927,7 @@ const realFuelStations = [
     "longitude": 9.350263774394989,
     "prices": {
       "Benzina": 1.795,
-      "Gasolio": 2.075,
+      "Gasolio": 2.065,
       "GPL": 0.895
     }
   },
@@ -91060,7 +91064,7 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.866,
       "Gasolio": 2.126,
-      "Diesel Premium": 2.406
+      "Diesel Premium": 2.346
     }
   },
   {
@@ -92692,8 +92696,8 @@ const realFuelStations = [
     "latitude": 42.797874424406324,
     "longitude": 11.134345447560635,
     "prices": {
-      "Benzina": 1.799,
-      "Gasolio": 2.029
+      "Benzina": 1.819,
+      "Gasolio": 2.039
     }
   },
   {
@@ -92704,9 +92708,9 @@ const realFuelStations = [
     "latitude": 42.7634314,
     "longitude": 11.1082305,
     "prices": {
-      "Benzina": 1.799,
-      "Gasolio": 2.029,
-      "Diesel Premium": 2.229
+      "Benzina": 1.819,
+      "Gasolio": 2.039,
+      "Diesel Premium": 2.239
     }
   },
   {
@@ -92731,9 +92735,9 @@ const realFuelStations = [
     "longitude": 11.075946,
     "prices": {
       "Benzina": 1.879,
-      "Gasolio": 2.159,
+      "Gasolio": 2.129,
       "GPL": 0.809,
-      "Diesel Premium": 2.359
+      "Diesel Premium": 2.329
     }
   },
   {
@@ -93680,8 +93684,8 @@ const realFuelStations = [
     "latitude": 43.78233,
     "longitude": 7.64981,
     "prices": {
-      "Benzina": 1.865,
-      "Gasolio": 2.135
+      "Benzina": 1.859,
+      "Gasolio": 2.129
     }
   },
   {
@@ -93986,8 +93990,8 @@ const realFuelStations = [
     "latitude": 43.8899030220822,
     "longitude": 8.033465261376932,
     "prices": {
-      "Benzina": 1.879,
-      "Gasolio": 2.139,
+      "Benzina": 1.859,
+      "Gasolio": 2.129,
       "Diesel Premium": 2.449
     }
   },
@@ -94154,18 +94158,6 @@ const realFuelStations = [
     }
   },
   {
-    "id": 8282,
-    "name": "RIVIERA PONENTE SERVICES DI GRANCHELLI GIANNI",
-    "brand": "Agip Eni",
-    "address": "AURELIA 43 18016, SAN BARTOLOMEO AL MARE",
-    "latitude": 43.92165644800558,
-    "longitude": 8.103269934654236,
-    "prices": {
-      "Benzina": 1.99,
-      "Gasolio": 2.19
-    }
-  },
-  {
     "id": 62718,
     "name": "SARNI S.R.L.",
     "brand": "Esso",
@@ -94249,7 +94241,7 @@ const realFuelStations = [
     "longitude": 7.767098275238141,
     "prices": {
       "Benzina": 1.869,
-      "Gasolio": 2.139
+      "Gasolio": 2.119
     }
   },
   {
@@ -95251,9 +95243,9 @@ const realFuelStations = [
     "latitude": 39.159098972769904,
     "longitude": 16.778501085041853,
     "prices": {
-      "Benzina": 1.899,
-      "Gasolio": 2.169,
-      "Diesel Premium": 2.369
+      "Benzina": 1.889,
+      "Gasolio": 2.159,
+      "Diesel Premium": 2.359
     }
   },
   {
@@ -95364,8 +95356,8 @@ const realFuelStations = [
     "latitude": 39.08243423538982,
     "longitude": 17.11817625325942,
     "prices": {
-      "Benzina": 1.848,
-      "Gasolio": 2.109
+      "Benzina": 1.858,
+      "Gasolio": 2.118
     }
   },
   {
@@ -95404,8 +95396,8 @@ const realFuelStations = [
     "latitude": 39.06439700747129,
     "longitude": 17.108346223831173,
     "prices": {
-      "Benzina": 1.857,
-      "Gasolio": 2.117
+      "Benzina": 1.867,
+      "Gasolio": 2.137
     }
   },
   {
@@ -95503,7 +95495,7 @@ const realFuelStations = [
     "longitude": 17.000677586389315,
     "prices": {
       "Benzina": 1.886,
-      "Gasolio": 2.156,
+      "Gasolio": 2.146,
       "Diesel Premium": 1.729
     }
   },
@@ -95765,8 +95757,8 @@ const realFuelStations = [
     "latitude": 45.94299001618969,
     "longitude": 9.462996176102479,
     "prices": {
-      "Benzina": 1.829,
-      "Gasolio": 2.109
+      "Benzina": 1.819,
+      "Gasolio": 2.099
     }
   },
   {
@@ -95789,9 +95781,9 @@ const realFuelStations = [
     "latitude": 45.750214580037486,
     "longitude": 9.285870896295137,
     "prices": {
-      "Benzina": 1.849,
-      "Gasolio": 2.129,
-      "Diesel Premium": 2.329
+      "Benzina": 1.854,
+      "Gasolio": 2.124,
+      "Diesel Premium": 2.324
     }
   },
   {
@@ -95915,7 +95907,7 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.839,
       "Gasolio": 2.119,
-      "GPL": 0.849
+      "GPL": 0.829
     }
   },
   {
@@ -97426,7 +97418,7 @@ const realFuelStations = [
     "latitude": 40.311863000123,
     "longitude": 18.189189000123,
     "prices": {
-      "Benzina": 1.849,
+      "Benzina": 1.839,
       "Gasolio": 2.099,
       "GPL": 0.767
     }
@@ -98226,8 +98218,8 @@ const realFuelStations = [
     "latitude": 40.048618905484695,
     "longitude": 18.003025129437447,
     "prices": {
-      "Benzina": 1.874,
-      "Gasolio": 2.119
+      "Benzina": 1.864,
+      "Gasolio": 2.089
     }
   },
   {
@@ -98381,7 +98373,7 @@ const realFuelStations = [
     "longitude": 18.209236870544373,
     "prices": {
       "Benzina": 1.838,
-      "Gasolio": 2.097
+      "Gasolio": 2.078
     }
   },
   {
@@ -98924,7 +98916,7 @@ const realFuelStations = [
     "latitude": 40.33502372007758,
     "longitude": 18.166960403323174,
     "prices": {
-      "Benzina": 1.889,
+      "Benzina": 1.859,
       "Gasolio": 2.129,
       "Diesel Premium": 2.329
     }
@@ -99819,8 +99811,8 @@ const realFuelStations = [
     "latitude": 40.29401856247544,
     "longitude": 17.859458550810814,
     "prices": {
-      "Benzina": 1.899,
-      "Gasolio": 2.149,
+      "Benzina": 1.849,
+      "Gasolio": 2.099,
       "GPL": 0.829
     }
   },
@@ -102066,9 +102058,9 @@ const realFuelStations = [
     "latitude": 43.3213231,
     "longitude": 10.5111139,
     "prices": {
-      "Benzina": 1.827,
-      "Gasolio": 2.087,
-      "Diesel Premium": 2.237
+      "Benzina": 1.837,
+      "Gasolio": 2.067,
+      "Diesel Premium": 2.217
     }
   },
   {
@@ -102153,8 +102145,8 @@ const realFuelStations = [
     "latitude": 43.33,
     "longitude": 10.5243,
     "prices": {
-      "Benzina": 1.798,
-      "Gasolio": 2.078,
+      "Benzina": 1.758,
+      "Gasolio": 2.048,
       "Metano": 2.258,
       "GPL": 0.769
     }
@@ -104431,11 +104423,11 @@ const realFuelStations = [
     "latitude": 45.40937549614665,
     "longitude": 9.443078935146332,
     "prices": {
-      "Benzina": 1.899,
-      "Gasolio": 2.179,
+      "Benzina": 1.879,
+      "Gasolio": 2.149,
       "Metano": 2.199,
       "GPL": 0.893,
-      "Diesel Premium": 2.479
+      "Diesel Premium": 2.449
     }
   },
   {
@@ -106657,7 +106649,7 @@ const realFuelStations = [
     "latitude": 41.415102471661285,
     "longitude": 13.038764255819729,
     "prices": {
-      "Benzina": 1.859,
+      "Benzina": 1.899,
       "Gasolio": 2.109
     }
   },
@@ -107102,9 +107094,9 @@ const realFuelStations = [
     "latitude": 41.48710954821878,
     "longitude": 13.034318089485168,
     "prices": {
-      "Benzina": 1.87,
-      "Gasolio": 2.13,
-      "Diesel Premium": 2.23
+      "Benzina": 1.869,
+      "Gasolio": 2.129,
+      "Diesel Premium": 2.229
     }
   },
   {
@@ -109345,7 +109337,7 @@ const realFuelStations = [
     "longitude": 10.218404978513718,
     "prices": {
       "Benzina": 1.869,
-      "Gasolio": 2.119,
+      "Gasolio": 2.109,
       "Diesel Premium": 2.219
     }
   },
@@ -109399,7 +109391,7 @@ const realFuelStations = [
     "longitude": 10.410734117031097,
     "prices": {
       "Benzina": 1.859,
-      "Gasolio": 2.129
+      "Gasolio": 2.119
     }
   },
   {
@@ -109509,8 +109501,8 @@ const realFuelStations = [
     "latitude": 43.98517815305623,
     "longitude": 10.220120222237412,
     "prices": {
-      "Benzina": 1.839,
-      "Gasolio": 2.099
+      "Benzina": 1.869,
+      "Gasolio": 2.129
     }
   },
   {
@@ -109865,8 +109857,8 @@ const realFuelStations = [
     "latitude": 45.56791207197751,
     "longitude": 9.354167308554679,
     "prices": {
-      "Benzina": 1.799,
-      "Gasolio": 2.079,
+      "Benzina": 1.829,
+      "Gasolio": 2.099,
       "GPL": 0.859
     }
   },
@@ -110156,7 +110148,7 @@ const realFuelStations = [
     "latitude": 45.54659960785789,
     "longitude": 9.292266169905815,
     "prices": {
-      "Benzina": 1.839,
+      "Benzina": 1.829,
       "Gasolio": 2.099
     }
   },
@@ -112452,18 +112444,6 @@ const realFuelStations = [
     }
   },
   {
-    "id": 52456,
-    "name": "NOVELLI FABRIZIO",
-    "brand": "Api-Ip",
-    "address": "VIA CUPO SN 62021, APIRO",
-    "latitude": 43.389338071367064,
-    "longitude": 13.129117488861079,
-    "prices": {
-      "Benzina": 1.86,
-      "Gasolio": 2.09
-    }
-  },
-  {
     "id": 54930,
     "name": "GIACHE' PAOLO",
     "brand": "Agip Eni",
@@ -112602,18 +112582,6 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.889,
       "Gasolio": 2.129
-    }
-  },
-  {
-    "id": 22181,
-    "name": "MOSCHETTANI EMANUELE",
-    "brand": "Pompe Bianche",
-    "address": "VIA VIRGILIO 8 62011, CINGOLI",
-    "latitude": 43.4351783196317,
-    "longitude": 13.247094478002055,
-    "prices": {
-      "Benzina": 1.689,
-      "Gasolio": 1.699
     }
   },
   {
@@ -113741,7 +113709,7 @@ const realFuelStations = [
     "longitude": 13.469903989539944,
     "prices": {
       "Benzina": 1.879,
-      "Gasolio": 2.126
+      "Gasolio": 2.119
     }
   },
   {
@@ -113915,7 +113883,7 @@ const realFuelStations = [
     "latitude": 43.374897,
     "longitude": 13.690997,
     "prices": {
-      "Benzina": 1.839,
+      "Benzina": 1.819,
       "Gasolio": 2.099,
       "Diesel Premium": 2.299
     }
@@ -115071,7 +115039,7 @@ const realFuelStations = [
     "longitude": 15.13421323619366,
     "prices": {
       "Benzina": 1.869,
-      "Gasolio": 2.139
+      "Gasolio": 2.129
     }
   },
   {
@@ -117153,7 +117121,7 @@ const realFuelStations = [
     "longitude": 15.099862166235766,
     "prices": {
       "Benzina": 1.899,
-      "Gasolio": 2.199
+      "Gasolio": 2.139
     }
   },
   {
@@ -118022,7 +117990,7 @@ const realFuelStations = [
     "longitude": 8.924936945144509,
     "prices": {
       "Benzina": 1.859,
-      "Gasolio": 2.129
+      "Gasolio": 2.119
     }
   },
   {
@@ -118033,8 +118001,8 @@ const realFuelStations = [
     "latitude": 45.3435271,
     "longitude": 9.2698085,
     "prices": {
-      "Benzina": 1.799,
-      "Gasolio": 2.079,
+      "Benzina": 1.858,
+      "Gasolio": 2.118,
       "GPL": 0.859
     }
   },
@@ -118706,18 +118674,6 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.899,
       "Gasolio": 2.179
-    }
-  },
-  {
-    "id": 3548,
-    "name": "NUOVA SIDAP S.R.L.",
-    "brand": "Api-Ip",
-    "address": "A4 MILANO-BRESCIA, Km. 133+599, Est - 20092, CINISELLO BALSAMO",
-    "latitude": 45.54819602199825,
-    "longitude": 9.208756966934175,
-    "prices": {
-      "Benzina": 1.929,
-      "Gasolio": 2.199
     }
   },
   {
@@ -119720,9 +119676,9 @@ const realFuelStations = [
     "longitude": 9.039987696299486,
     "prices": {
       "Benzina": 1.889,
-      "Gasolio": 2.159,
+      "Gasolio": 2.129,
       "GPL": 0.869,
-      "Diesel Premium": 2.359
+      "Diesel Premium": 2.329
     }
   },
   {
@@ -120139,7 +120095,7 @@ const realFuelStations = [
     "longitude": 8.806335926055908,
     "prices": {
       "Benzina": 1.859,
-      "Gasolio": 2.139
+      "Gasolio": 2.129
     }
   },
   {
@@ -121232,9 +121188,9 @@ const realFuelStations = [
     "latitude": 45.425717586169625,
     "longitude": 9.202956285640726,
     "prices": {
-      "Benzina": 1.869,
-      "Gasolio": 2.149,
-      "Diesel Premium": 2.349
+      "Benzina": 1.839,
+      "Gasolio": 2.129,
+      "Diesel Premium": 2.329
     }
   },
   {
@@ -121577,8 +121533,8 @@ const realFuelStations = [
     "latitude": 45.521098633172315,
     "longitude": 9.148152916455397,
     "prices": {
-      "Benzina": 1.839,
-      "Gasolio": 2.044,
+      "Benzina": 1.849,
+      "Gasolio": 2.049,
       "GPL": 0.869
     }
   },
@@ -123566,8 +123522,8 @@ const realFuelStations = [
     "latitude": 45.57421087244983,
     "longitude": 9.17557418346405,
     "prices": {
-      "Benzina": 1.799,
-      "Gasolio": 2.059,
+      "Benzina": 1.809,
+      "Gasolio": 2.049,
       "Metano": 2.199,
       "GPL": 0.819
     }
@@ -124109,7 +124065,7 @@ const realFuelStations = [
     "latitude": 45.515219533472575,
     "longitude": 9.006143106056697,
     "prices": {
-      "Benzina": 1.897,
+      "Benzina": 1.947,
       "Gasolio": 2.188
     }
   },
@@ -126293,8 +126249,8 @@ const realFuelStations = [
     "latitude": 45.18624528203942,
     "longitude": 10.982416800043197,
     "prices": {
-      "Benzina": 1.879,
-      "Gasolio": 2.159,
+      "Benzina": 1.859,
+      "Gasolio": 2.149,
       "GPL": 0.799
     }
   },
@@ -126767,7 +126723,7 @@ const realFuelStations = [
       "Benzina": 1.87,
       "Gasolio": 2.13,
       "Metano": 2.077,
-      "GPL": 0.789,
+      "GPL": 0.779,
       "Diesel Premium": 2.23
     }
   },
@@ -128800,8 +128756,8 @@ const realFuelStations = [
     "latitude": 44.21049641716598,
     "longitude": 10.796433172851572,
     "prices": {
-      "Benzina": 1.889,
-      "Gasolio": 2.139,
+      "Benzina": 1.879,
+      "Gasolio": 2.129,
       "GPL": 0.899
     }
   },
@@ -129333,7 +129289,7 @@ const realFuelStations = [
     "latitude": 44.531052101219665,
     "longitude": 10.89270830154419,
     "prices": {
-      "Metano": 1.899
+      "Metano": 1.999
     }
   },
   {
@@ -129544,7 +129500,7 @@ const realFuelStations = [
     "longitude": 11.147467866539955,
     "prices": {
       "Benzina": 1.847,
-      "Gasolio": 2.107
+      "Gasolio": 2.097
     }
   },
   {
@@ -129798,7 +129754,7 @@ const realFuelStations = [
     "latitude": 44.60644769915782,
     "longitude": 10.934094190597534,
     "prices": {
-      "Benzina": 1.849,
+      "Benzina": 1.839,
       "Gasolio": 2.099,
       "GPL": 0.839
     }
@@ -130043,7 +129999,7 @@ const realFuelStations = [
     "latitude": 44.702618666666666,
     "longitude": 10.895396666666667,
     "prices": {
-      "Benzina": 1.889,
+      "Benzina": 1.899,
       "Gasolio": 2.139,
       "GPL": 0.859
     }
@@ -131991,8 +131947,8 @@ const realFuelStations = [
     "latitude": 44.037157706468435,
     "longitude": 10.104457898596205,
     "prices": {
-      "Benzina": 1.869,
-      "Gasolio": 2.129
+      "Benzina": 1.899,
+      "Gasolio": 2.169
     }
   },
   {
@@ -135835,7 +135791,7 @@ const realFuelStations = [
     "latitude": 40.93326097817131,
     "longitude": 14.22273993492126,
     "prices": {
-      "Benzina": 1.838,
+      "Benzina": 1.839,
       "Gasolio": 2.079,
       "Metano": 2.098,
       "GPL": 0.799
@@ -135901,7 +135857,7 @@ const realFuelStations = [
     "longitude": 14.054792480985611,
     "prices": {
       "Benzina": 1.795,
-      "Gasolio": 2.025,
+      "Gasolio": 1.995,
       "GPL": 0.735
     }
   },
@@ -135987,7 +135943,7 @@ const realFuelStations = [
     "longitude": 14.505942105522536,
     "prices": {
       "Benzina": 1.859,
-      "Gasolio": 2.099,
+      "Gasolio": 2.079,
       "Diesel Premium": 2.339
     }
   },
@@ -136145,8 +136101,8 @@ const realFuelStations = [
     "latitude": 40.903637,
     "longitude": 14.564212,
     "prices": {
-      "Benzina": 1.819,
-      "Gasolio": 2.019
+      "Benzina": 1.849,
+      "Gasolio": 2.059
     }
   },
   {
@@ -136478,7 +136434,7 @@ const realFuelStations = [
     "longitude": 14.372517113272181,
     "prices": {
       "Benzina": 1.829,
-      "Gasolio": 2.049
+      "Gasolio": 2.029
     }
   },
   {
@@ -139183,8 +139139,8 @@ const realFuelStations = [
     "latitude": 40.85189055798149,
     "longitude": 14.225102323046258,
     "prices": {
-      "Benzina": 2.299,
-      "Gasolio": 2.399
+      "Benzina": 1.999,
+      "Gasolio": 2.199
     }
   },
   {
@@ -139480,8 +139436,8 @@ const realFuelStations = [
     "latitude": 40.9221745522669,
     "longitude": 14.533480410238681,
     "prices": {
-      "Benzina": 1.789,
-      "Gasolio": 1.999
+      "Benzina": 1.819,
+      "Gasolio": 2.019
     }
   },
   {
@@ -140033,9 +139989,9 @@ const realFuelStations = [
     "latitude": 40.90547662439095,
     "longitude": 14.388818828836065,
     "prices": {
-      "Benzina": 1.879,
-      "Gasolio": 2.159,
-      "Diesel Premium": 2.159
+      "Benzina": 1.849,
+      "Gasolio": 2.079,
+      "Diesel Premium": 2.079
     }
   },
   {
@@ -140137,8 +140093,8 @@ const realFuelStations = [
     "latitude": 40.90048210420184,
     "longitude": 14.386489391326904,
     "prices": {
-      "Benzina": 1.839,
-      "Gasolio": 2.049,
+      "Benzina": 1.799,
+      "Gasolio": 1.999,
       "GPL": 0.779
     }
   },
@@ -140484,8 +140440,8 @@ const realFuelStations = [
     "latitude": 40.85345315685109,
     "longitude": 14.114012494683266,
     "prices": {
-      "Benzina": 1.769,
-      "Gasolio": 1.999,
+      "Benzina": 1.76,
+      "Gasolio": 1.99,
       "GPL": 0.758
     }
   },
@@ -140509,8 +140465,8 @@ const realFuelStations = [
     "latitude": 40.86432349867698,
     "longitude": 14.130531549453735,
     "prices": {
-      "Benzina": 1.769,
-      "Gasolio": 1.999,
+      "Benzina": 1.76,
+      "Gasolio": 1.99,
       "Metano": 1.699,
       "GPL": 0.758
     }
@@ -140610,7 +140566,7 @@ const realFuelStations = [
     "longitude": 14.095617905259132,
     "prices": {
       "Benzina": 1.829,
-      "Gasolio": 2.099,
+      "Gasolio": 2.069,
       "Diesel Premium": 2.319
     }
   },
@@ -140683,7 +140639,7 @@ const realFuelStations = [
     "latitude": 40.91997600296579,
     "longitude": 14.11744425644872,
     "prices": {
-      "Benzina": 1.784,
+      "Benzina": 1.789,
       "Gasolio": 2.034
     }
   },
@@ -140737,7 +140693,7 @@ const realFuelStations = [
     "longitude": 14.150978028774261,
     "prices": {
       "Benzina": 1.899,
-      "Gasolio": 2.119,
+      "Gasolio": 2.139,
       "Diesel Premium": 2.449
     }
   },
@@ -140863,8 +140819,8 @@ const realFuelStations = [
     "latitude": 40.882320665711205,
     "longitude": 14.120328169476124,
     "prices": {
-      "Benzina": 1.769,
-      "Gasolio": 1.995,
+      "Benzina": 1.76,
+      "Gasolio": 1.99,
       "GPL": 0.735
     }
   },
@@ -141443,8 +141399,8 @@ const realFuelStations = [
     "latitude": 40.883091,
     "longitude": 14.394,
     "prices": {
-      "Benzina": 1.849,
-      "Gasolio": 2.094
+      "Benzina": 1.839,
+      "Gasolio": 2.059
     }
   },
   {
@@ -142539,8 +142495,8 @@ const realFuelStations = [
     "latitude": 40.79220939502857,
     "longitude": 14.358681589365005,
     "prices": {
-      "Benzina": 1.839,
-      "Gasolio": 2.099,
+      "Benzina": 1.829,
+      "Gasolio": 2.079,
       "Metano": 2.199,
       "GPL": 0.799,
       "Diesel Premium": 2.599
@@ -143408,7 +143364,7 @@ const realFuelStations = [
     "latitude": 45.74527737813549,
     "longitude": 8.565547322090197,
     "prices": {
-      "Benzina": 1.878,
+      "Benzina": 1.799,
       "Gasolio": 2.077,
       "GPL": 0.819
     }
@@ -143445,9 +143401,9 @@ const realFuelStations = [
     "latitude": 45.48512989144204,
     "longitude": 8.705066735459566,
     "prices": {
-      "Benzina": 1.819,
-      "Gasolio": 2.109,
-      "Diesel Premium": 2.309
+      "Benzina": 1.829,
+      "Gasolio": 2.119,
+      "Diesel Premium": 2.319
     }
   },
   {
@@ -144043,7 +143999,7 @@ const realFuelStations = [
     "latitude": 45.43493141078355,
     "longitude": 8.614511457672132,
     "prices": {
-      "Benzina": 1.878,
+      "Benzina": 1.868,
       "Gasolio": 2.128
     }
   },
@@ -144518,6 +144474,18 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.859,
       "Gasolio": 2.129
+    }
+  },
+  {
+    "id": 31509,
+    "name": "ECONOMY S.R.L.",
+    "brand": "Api-Ip",
+    "address": "S.P.NOVARA BRIANDRATE KM 3,165 13 28060, SAN PIETRO MOSEZZO",
+    "latitude": 45.45379589140723,
+    "longitude": 8.561219573020935,
+    "prices": {
+      "Benzina": 1.999,
+      "Gasolio": 2.199
     }
   },
   {
@@ -145000,8 +144968,8 @@ const realFuelStations = [
     "latitude": 40.40835,
     "longitude": 9.63497,
     "prices": {
-      "Benzina": 1.899,
-      "Gasolio": 2.159
+      "Benzina": 1.879,
+      "Gasolio": 2.139
     }
   },
   {
@@ -145459,7 +145427,7 @@ const realFuelStations = [
     "longitude": 9.412420436751116,
     "prices": {
       "Benzina": 1.879,
-      "Gasolio": 2.139
+      "Gasolio": 2.129
     }
   },
   {
@@ -145569,7 +145537,7 @@ const realFuelStations = [
     "longitude": 8.898035287857056,
     "prices": {
       "Benzina": 1.929,
-      "Gasolio": 2.259
+      "Gasolio": 2.149
     }
   },
   {
@@ -145630,7 +145598,7 @@ const realFuelStations = [
     "longitude": 9.6865828,
     "prices": {
       "Benzina": 1.899,
-      "Gasolio": 2.179
+      "Gasolio": 2.159
     }
   },
   {
@@ -146803,8 +146771,8 @@ const realFuelStations = [
     "latitude": 38.08869519481002,
     "longitude": 13.500760829360956,
     "prices": {
-      "Benzina": 1.879,
-      "Gasolio": 2.159
+      "Benzina": 1.859,
+      "Gasolio": 2.129
     }
   },
   {
@@ -149693,8 +149661,8 @@ const realFuelStations = [
     "latitude": 38.127446999171916,
     "longitude": 13.32542202095567,
     "prices": {
-      "Benzina": 1.798,
-      "Gasolio": 2.058
+      "Benzina": 1.796,
+      "Gasolio": 2.056
     }
   },
   {
@@ -150837,8 +150805,8 @@ const realFuelStations = [
     "latitude": 37.813689535356865,
     "longitude": 14.09300327116398,
     "prices": {
-      "Benzina": 1.859,
-      "Gasolio": 2.099,
+      "Benzina": 1.879,
+      "Gasolio": 2.139,
       "Metano": 2.285
     }
   },
@@ -151033,9 +151001,9 @@ const realFuelStations = [
     "latitude": 37.966788350130955,
     "longitude": 13.180333524942398,
     "prices": {
-      "Benzina": 1.886,
-      "Gasolio": 2.146,
-      "Diesel Premium": 2.499
+      "Benzina": 1.876,
+      "Gasolio": 2.136,
+      "Diesel Premium": 2.399
     }
   },
   {
@@ -151632,7 +151600,7 @@ const realFuelStations = [
     "longitude": 9.446962773799896,
     "prices": {
       "Benzina": 1.839,
-      "Gasolio": 2.129,
+      "Gasolio": 2.119,
       "Diesel Premium": 2.329
     }
   },
@@ -152819,7 +152787,7 @@ const realFuelStations = [
     "longitude": 9.654744246074642,
     "prices": {
       "Benzina": 1.799,
-      "Gasolio": 2.059,
+      "Gasolio": 2.049,
       "GPL": 0.809
     }
   },
@@ -152855,8 +152823,8 @@ const realFuelStations = [
     "latitude": 45.05478340798708,
     "longitude": 9.66283768415451,
     "prices": {
-      "Benzina": 1.817,
-      "Gasolio": 2.068
+      "Benzina": 1.857,
+      "Gasolio": 2.098
     }
   },
   {
@@ -153642,7 +153610,7 @@ const realFuelStations = [
     "longitude": 11.99598,
     "prices": {
       "Benzina": 1.849,
-      "Gasolio": 2.049
+      "Gasolio": 2.069
     }
   },
   {
@@ -154071,9 +154039,9 @@ const realFuelStations = [
     "latitude": 45.6222937826969,
     "longitude": 11.793902095383157,
     "prices": {
-      "Benzina": 1.844,
-      "Gasolio": 2.134,
-      "Diesel Premium": 2.434
+      "Benzina": 1.849,
+      "Gasolio": 2.139,
+      "Diesel Premium": 2.439
     }
   },
   {
@@ -154687,7 +154655,7 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.869,
       "Gasolio": 2.129,
-      "Metano": 2.099,
+      "Metano": 2.089,
       "GPL": 0.899,
       "Diesel Premium": 2.429
     }
@@ -156256,8 +156224,8 @@ const realFuelStations = [
     "longitude": 11.898229569196701,
     "prices": {
       "Benzina": 1.779,
-      "Gasolio": 2.039,
-      "Diesel Premium": 2.239
+      "Gasolio": 2.059,
+      "Diesel Premium": 2.259
     }
   },
   {
@@ -158747,7 +158715,7 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.869,
       "Gasolio": 2.129,
-      "Diesel Premium": 2.249
+      "Diesel Premium": 2.259
     }
   },
   {
@@ -159192,8 +159160,8 @@ const realFuelStations = [
     "latitude": 43.071518084721546,
     "longitude": 12.524214982986445,
     "prices": {
-      "Benzina": 1.869,
-      "Gasolio": 2.129,
+      "Benzina": 1.849,
+      "Gasolio": 2.119,
       "GPL": 0.819
     }
   },
@@ -159566,8 +159534,8 @@ const realFuelStations = [
     "latitude": 43.506135000123,
     "longitude": 12.154557000123,
     "prices": {
-      "Benzina": 1.905,
-      "Gasolio": 2.185
+      "Benzina": 1.879,
+      "Gasolio": 2.159
     }
   },
   {
@@ -159677,9 +159645,9 @@ const realFuelStations = [
     "latitude": 43.465937937318195,
     "longitude": 12.232400213787855,
     "prices": {
-      "Benzina": 1.879,
-      "Gasolio": 2.149,
-      "Diesel Premium": 2.149
+      "Benzina": 1.849,
+      "Gasolio": 2.119,
+      "Diesel Premium": 2.119
     }
   },
   {
@@ -159766,7 +159734,7 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.889,
       "Gasolio": 2.129,
-      "Metano": 2.099,
+      "Metano": 1.999,
       "GPL": 0.899
     }
   },
@@ -159780,7 +159748,7 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.875,
       "Gasolio": 2.125,
-      "Metano": 2.099,
+      "Metano": 1.999,
       "GPL": 0.899
     }
   },
@@ -160725,7 +160693,7 @@ const realFuelStations = [
     "latitude": 43.31215325999843,
     "longitude": 12.575422391401617,
     "prices": {
-      "Benzina": 1.879,
+      "Benzina": 1.869,
       "Gasolio": 2.129,
       "Diesel Premium": 2.449
     }
@@ -160987,8 +160955,8 @@ const realFuelStations = [
     "latitude": 42.7623937,
     "longitude": 12.5239684,
     "prices": {
-      "Benzina": 1.909,
-      "Gasolio": 2.189
+      "Benzina": 1.879,
+      "Gasolio": 2.149
     }
   },
   {
@@ -161035,8 +161003,8 @@ const realFuelStations = [
     "latitude": 42.881902000123,
     "longitude": 12.580910000123,
     "prices": {
-      "Benzina": 1.939,
-      "Gasolio": 2.179
+      "Benzina": 1.919,
+      "Gasolio": 2.159
     }
   },
   {
@@ -162431,7 +162399,7 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.858,
       "Gasolio": 2.109,
-      "GPL": 0.849
+      "GPL": 0.829
     }
   },
   {
@@ -162480,8 +162448,8 @@ const realFuelStations = [
     "latitude": 42.7243253,
     "longitude": 12.6589676,
     "prices": {
-      "Benzina": 1.849,
-      "Gasolio": 2.119
+      "Benzina": 1.839,
+      "Gasolio": 2.089
     }
   },
   {
@@ -162658,8 +162626,8 @@ const realFuelStations = [
     "latitude": 42.878051,
     "longitude": 12.398687,
     "prices": {
-      "Benzina": 1.879,
-      "Gasolio": 2.139,
+      "Benzina": 1.859,
+      "Gasolio": 2.129,
       "Metano": 2.399,
       "GPL": 0.879
     }
@@ -165097,8 +165065,8 @@ const realFuelStations = [
     "latitude": 43.68441602706241,
     "longitude": 10.66079244017601,
     "prices": {
-      "Benzina": 1.829,
-      "Gasolio": 2.109
+      "Benzina": 1.824,
+      "Gasolio": 2.104
     }
   },
   {
@@ -166543,9 +166511,9 @@ const realFuelStations = [
     "latitude": 45.930082031679405,
     "longitude": 12.645041181059241,
     "prices": {
-      "Benzina": 1.804,
-      "Gasolio": 2.059,
-      "Diesel Premium": 2.129
+      "Benzina": 1.819,
+      "Gasolio": 2.079,
+      "Diesel Premium": 2.152
     }
   },
   {
@@ -168986,7 +168954,7 @@ const realFuelStations = [
     "latitude": 44.840345651649855,
     "longitude": 10.153849862243646,
     "prices": {
-      "Benzina": 1.869,
+      "Benzina": 1.859,
       "Gasolio": 2.119,
       "GPL": 0.849
     }
@@ -169714,8 +169682,8 @@ const realFuelStations = [
     "latitude": 44.85027259937631,
     "longitude": 10.25979222121282,
     "prices": {
-      "Benzina": 1.879,
-      "Gasolio": 2.135,
+      "Benzina": 1.869,
+      "Gasolio": 2.129,
       "GPL": 0.859,
       "Diesel Premium": 2.559
     }
@@ -171127,9 +171095,9 @@ const realFuelStations = [
     "latitude": 43.9224107669142,
     "longitude": 10.921048521995544,
     "prices": {
-      "Benzina": 1.877,
-      "Gasolio": 2.137,
-      "Diesel Premium": 2.287
+      "Benzina": 1.927,
+      "Gasolio": 2.167,
+      "Diesel Premium": 2.317
     }
   },
   {
@@ -171140,10 +171108,10 @@ const realFuelStations = [
     "latitude": 43.91858237930583,
     "longitude": 10.886490941047668,
     "prices": {
-      "Benzina": 1.879,
-      "Gasolio": 2.119,
+      "Benzina": 1.889,
+      "Gasolio": 2.129,
       "GPL": 0.829,
-      "Diesel Premium": 2.369
+      "Diesel Premium": 2.379
     }
   },
   {
@@ -171154,8 +171122,8 @@ const realFuelStations = [
     "latitude": 43.94028489791312,
     "longitude": 10.92697159630129,
     "prices": {
-      "Benzina": 1.869,
-      "Gasolio": 2.129
+      "Benzina": 1.929,
+      "Gasolio": 2.169
     }
   },
   {
@@ -171191,10 +171159,10 @@ const realFuelStations = [
     "latitude": 43.91670539797134,
     "longitude": 10.938181877136225,
     "prices": {
-      "Benzina": 1.867,
-      "Gasolio": 2.127,
+      "Benzina": 1.897,
+      "Gasolio": 2.157,
       "GPL": 0.859,
-      "Diesel Premium": 2.247
+      "Diesel Premium": 2.237
     }
   },
   {
@@ -171455,10 +171423,10 @@ const realFuelStations = [
     "latitude": 43.90296266666561,
     "longitude": 10.920669037850985,
     "prices": {
-      "Benzina": 1.847,
-      "Gasolio": 2.097,
-      "GPL": 0.799,
-      "Diesel Premium": 2.259
+      "Benzina": 1.959,
+      "Gasolio": 2.199,
+      "GPL": 0.859,
+      "Diesel Premium": 2.299
     }
   },
   {
@@ -171519,8 +171487,8 @@ const realFuelStations = [
     "latitude": 43.85446,
     "longitude": 10.746025,
     "prices": {
-      "Benzina": 1.773,
-      "Gasolio": 2.039,
+      "Benzina": 1.799,
+      "Gasolio": 2.059,
       "Diesel Premium": 2.249
     }
   },
@@ -171645,9 +171613,9 @@ const realFuelStations = [
     "latitude": 43.86065381768657,
     "longitude": 10.986513619643347,
     "prices": {
-      "Benzina": 1.877,
-      "Gasolio": 2.137,
-      "Diesel Premium": 2.297
+      "Benzina": 1.917,
+      "Gasolio": 2.177,
+      "Diesel Premium": 2.317
     }
   },
   {
@@ -171906,7 +171874,7 @@ const realFuelStations = [
     "latitude": 43.5494273,
     "longitude": 12.6502525,
     "prices": {
-      "Benzina": 1.819,
+      "Benzina": 1.859,
       "Gasolio": 2.049
     }
   },
@@ -174278,7 +174246,7 @@ const realFuelStations = [
     "longitude": 9.318427965044975,
     "prices": {
       "Benzina": 1.879,
-      "Gasolio": 2.129
+      "Gasolio": 2.119
     }
   },
   {
@@ -174417,8 +174385,8 @@ const realFuelStations = [
     "latitude": 45.1789401,
     "longitude": 8.984602899999999,
     "prices": {
-      "Benzina": 1.88,
-      "Gasolio": 2.129
+      "Benzina": 1.855,
+      "Gasolio": 2.115
     }
   },
   {
@@ -174664,7 +174632,7 @@ const realFuelStations = [
     "latitude": 45.2738764,
     "longitude": 8.7780817,
     "prices": {
-      "Benzina": 1.847,
+      "Benzina": 1.837,
       "Gasolio": 2.055,
       "GPL": 0.854
     }
@@ -175664,7 +175632,7 @@ const realFuelStations = [
     "longitude": 8.836912102997303,
     "prices": {
       "Benzina": 1.839,
-      "Gasolio": 2.139,
+      "Gasolio": 2.119,
       "Diesel Premium": 2.326
     }
   },
@@ -176146,7 +176114,7 @@ const realFuelStations = [
     "longitude": 15.934081748127937,
     "prices": {
       "Benzina": 1.949,
-      "Gasolio": 2.099
+      "Gasolio": 2.135
     }
   },
   {
@@ -176367,8 +176335,8 @@ const realFuelStations = [
     "latitude": 40.75703694518383,
     "longitude": 15.541359389400492,
     "prices": {
-      "Benzina": 1.919,
-      "Gasolio": 2.199
+      "Benzina": 1.899,
+      "Gasolio": 2.159
     }
   },
   {
@@ -176864,8 +176832,8 @@ const realFuelStations = [
     "latitude": 41.040204525253685,
     "longitude": 15.775958054978219,
     "prices": {
-      "Benzina": 1.859,
-      "Gasolio": 2.129
+      "Benzina": 1.849,
+      "Gasolio": 2.109
     }
   },
   {
@@ -177120,7 +177088,7 @@ const realFuelStations = [
     "latitude": 40.24340621361934,
     "longitude": 15.86950205768889,
     "prices": {
-      "Benzina": 1.849,
+      "Benzina": 1.859,
       "Gasolio": 2.069
     }
   },
@@ -180092,8 +180060,8 @@ const realFuelStations = [
     "latitude": 38.049346561952014,
     "longitude": 16.130096912384033,
     "prices": {
-      "Benzina": 1.848,
-      "Gasolio": 2.059
+      "Benzina": 1.888,
+      "Gasolio": 2.149
     }
   },
   {
@@ -180464,7 +180432,7 @@ const realFuelStations = [
     "longitude": 16.075569547290804,
     "prices": {
       "Benzina": 1.889,
-      "Gasolio": 2.159,
+      "Gasolio": 2.149,
       "Diesel Premium": 2.399
     }
   },
@@ -180867,7 +180835,7 @@ const realFuelStations = [
     "latitude": 38.30006284749157,
     "longitude": 16.328317584398974,
     "prices": {
-      "Benzina": 1.889,
+      "Benzina": 1.879,
       "Gasolio": 2.119
     }
   },
@@ -181499,9 +181467,9 @@ const realFuelStations = [
     "latitude": 38.10360751607276,
     "longitude": 15.651742368936539,
     "prices": {
-      "Benzina": 1.9,
-      "Gasolio": 2.18,
-      "Diesel Premium": 2.28
+      "Benzina": 1.87,
+      "Gasolio": 2.13,
+      "Diesel Premium": 2.23
     }
   },
   {
@@ -186121,7 +186089,7 @@ const realFuelStations = [
     "longitude": 14.692269265651703,
     "prices": {
       "Benzina": 1.869,
-      "Gasolio": 2.129,
+      "Gasolio": 2.109,
       "Diesel Premium": 2.429
     }
   },
@@ -187712,7 +187680,7 @@ const realFuelStations = [
     "longitude": 12.910708487033844,
     "prices": {
       "Benzina": 1.879,
-      "Gasolio": 2.179
+      "Gasolio": 2.129
     }
   },
   {
@@ -189207,7 +189175,7 @@ const realFuelStations = [
     "longitude": 12.95286476612091,
     "prices": {
       "Benzina": 1.889,
-      "Gasolio": 2.165
+      "Gasolio": 2.155
     }
   },
   {
@@ -189364,8 +189332,8 @@ const realFuelStations = [
     "latitude": 41.810148903177556,
     "longitude": 12.600938541664163,
     "prices": {
-      "Benzina": 1.865,
-      "Gasolio": 2.129
+      "Benzina": 1.855,
+      "Gasolio": 2.115
     }
   },
   {
@@ -189635,7 +189603,8 @@ const realFuelStations = [
     "latitude": 42.7812146,
     "longitude": 11.0981645,
     "prices": {
-      "Benzina": 1.849
+      "Benzina": 1.839,
+      "Gasolio": 2.079
     }
   },
   {
@@ -189706,8 +189675,8 @@ const realFuelStations = [
     "latitude": 42.1031133,
     "longitude": 11.8083789,
     "prices": {
-      "Benzina": 1.849,
-      "Gasolio": 2.089
+      "Benzina": 1.839,
+      "Gasolio": 2.079
     }
   },
   {
@@ -189904,7 +189873,7 @@ const realFuelStations = [
     "longitude": 12.676175767822286,
     "prices": {
       "Benzina": 1.859,
-      "Gasolio": 2.109
+      "Gasolio": 2.099
     }
   },
   {
@@ -190519,20 +190488,7 @@ const realFuelStations = [
     "latitude": 41.988197917251895,
     "longitude": 12.618546303004443,
     "prices": {
-      "Benzina": 1.899,
-      "Gasolio": 2.149,
-      "GPL": 0.799
-    }
-  },
-  {
-    "id": 59854,
-    "name": "ENERGIA DI FONTE NUOVA S.R.L.",
-    "brand": "Pompe Bianche",
-    "address": "Via Monte Argentario 99 00013, FONTE NUOVA",
-    "latitude": 41.9976421,
-    "longitude": 12.6297192,
-    "prices": {
-      "Benzina": 1.859,
+      "Benzina": 1.869,
       "Gasolio": 2.129,
       "GPL": 0.799
     }
@@ -190875,8 +190831,8 @@ const realFuelStations = [
     "latitude": 41.70207931915559,
     "longitude": 12.699385253098512,
     "prices": {
-      "Benzina": 1.899,
-      "Gasolio": 2.159,
+      "Benzina": 1.869,
+      "Gasolio": 2.099,
       "Diesel Premium": 2.649
     }
   },
@@ -191249,8 +191205,8 @@ const realFuelStations = [
     "latitude": 41.974207170887595,
     "longitude": 12.643432050315823,
     "prices": {
-      "Benzina": 1.869,
-      "Gasolio": 2.119
+      "Benzina": 1.859,
+      "Gasolio": 2.099
     }
   },
   {
@@ -191708,8 +191664,8 @@ const realFuelStations = [
     "latitude": 41.77134969168926,
     "longitude": 12.65178099755326,
     "prices": {
-      "Benzina": 1.999,
-      "Gasolio": 2.239
+      "Benzina": 1.969,
+      "Gasolio": 2.209
     }
   },
   {
@@ -192621,9 +192577,9 @@ const realFuelStations = [
     "latitude": 41.628956232941,
     "longitude": 12.477063685655594,
     "prices": {
-      "Benzina": 2.095,
-      "Gasolio": 2.355,
-      "Diesel Premium": 2.455
+      "Benzina": 1.875,
+      "Gasolio": 2.135,
+      "Diesel Premium": 2.235
     }
   },
   {
@@ -194108,7 +194064,7 @@ const realFuelStations = [
     "latitude": 41.826923538983195,
     "longitude": 12.491525890731818,
     "prices": {
-      "Benzina": 1.855,
+      "Benzina": 1.87,
       "Gasolio": 2.099,
       "GPL": 0.855,
       "Diesel Premium": 2.315
@@ -194719,9 +194675,9 @@ const realFuelStations = [
     "latitude": 41.8652995,
     "longitude": 12.5398867,
     "prices": {
-      "Benzina": 1.885,
-      "Gasolio": 2.165,
-      "Diesel Premium": 2.265
+      "Benzina": 1.875,
+      "Gasolio": 2.135,
+      "Diesel Premium": 2.235
     }
   },
   {
@@ -194769,9 +194725,9 @@ const realFuelStations = [
     "latitude": 41.7865286494981,
     "longitude": 12.432891726493835,
     "prices": {
-      "Benzina": 1.88,
-      "Gasolio": 2.14,
-      "Diesel Premium": 2.24
+      "Benzina": 1.87,
+      "Gasolio": 2.13,
+      "Diesel Premium": 2.23
     }
   },
   {
@@ -194795,7 +194751,7 @@ const realFuelStations = [
     "longitude": 12.5398193,
     "prices": {
       "Benzina": 1.899,
-      "Gasolio": 2.189
+      "Gasolio": 2.199
     }
   },
   {
@@ -195809,8 +195765,8 @@ const realFuelStations = [
     "latitude": 41.844360095568526,
     "longitude": 12.582102417945862,
     "prices": {
-      "Benzina": 1.86,
-      "Gasolio": 2.13
+      "Benzina": 1.999,
+      "Gasolio": 2.299
     }
   },
   {
@@ -196356,7 +196312,7 @@ const realFuelStations = [
     "longitude": 12.368239373016339,
     "prices": {
       "Benzina": 1.879,
-      "Gasolio": 2.129
+      "Gasolio": 2.109
     }
   },
   {
@@ -196827,7 +196783,7 @@ const realFuelStations = [
     "latitude": 41.91762795529374,
     "longitude": 12.454818785190582,
     "prices": {
-      "Benzina": 1.869,
+      "Benzina": 1.871,
       "Gasolio": 2.129
     }
   },
@@ -197633,7 +197589,7 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.838,
       "Gasolio": 2.088,
-      "GPL": 0.875
+      "GPL": 0.859
     }
   },
   {
@@ -197644,8 +197600,8 @@ const realFuelStations = [
     "latitude": 41.85258089264922,
     "longitude": 12.563212128597856,
     "prices": {
-      "Benzina": 1.879,
-      "Gasolio": 2.139
+      "Benzina": 1.869,
+      "Gasolio": 2.119
     }
   },
   {
@@ -198537,7 +198493,7 @@ const realFuelStations = [
     "longitude": 12.41501299940569,
     "prices": {
       "Benzina": 1.799,
-      "Gasolio": 2.089,
+      "Gasolio": 2.079,
       "Diesel Premium": 2.284
     }
   },
@@ -198999,7 +198955,7 @@ const realFuelStations = [
     "longitude": 12.5343128,
     "prices": {
       "Benzina": 1.869,
-      "Gasolio": 2.129
+      "Gasolio": 2.099
     }
   },
   {
@@ -199218,8 +199174,8 @@ const realFuelStations = [
     "latitude": 41.7937076421262,
     "longitude": 12.433216273784637,
     "prices": {
-      "Benzina": 1.878,
-      "Gasolio": 2.138,
+      "Benzina": 1.868,
+      "Gasolio": 2.128,
       "GPL": 0.818
     }
   },
@@ -200059,7 +200015,7 @@ const realFuelStations = [
     "latitude": 41.92798964700029,
     "longitude": 12.35359408903463,
     "prices": {
-      "Benzina": 1.879,
+      "Benzina": 1.869,
       "Gasolio": 2.139
     }
   },
@@ -200470,8 +200426,8 @@ const realFuelStations = [
     "latitude": 41.93103523265964,
     "longitude": 12.524014854178237,
     "prices": {
-      "Benzina": 1.929,
-      "Gasolio": 2.159
+      "Benzina": 1.909,
+      "Gasolio": 2.139
     }
   },
   {
@@ -200929,8 +200885,8 @@ const realFuelStations = [
     "latitude": 41.85059406751798,
     "longitude": 12.435046004962942,
     "prices": {
-      "Benzina": 1.809,
-      "Gasolio": 2.059
+      "Benzina": 1.819,
+      "Gasolio": 2.069
     }
   },
   {
@@ -201310,7 +201266,7 @@ const realFuelStations = [
     "latitude": 41.88269,
     "longitude": 12.54319,
     "prices": {
-      "Benzina": 1.859,
+      "Benzina": 1.829,
       "Gasolio": 2.099,
       "Diesel Premium": 2.349
     }
@@ -201572,7 +201528,7 @@ const realFuelStations = [
     "longitude": 12.5126,
     "prices": {
       "Benzina": 1.749,
-      "Gasolio": 2.039
+      "Gasolio": 2.029
     }
   },
   {
@@ -201633,7 +201589,7 @@ const realFuelStations = [
     "longitude": 12.448862219985104,
     "prices": {
       "Benzina": 1.809,
-      "Gasolio": 2.059
+      "Gasolio": 2.049
     }
   },
   {
@@ -202375,7 +202331,7 @@ const realFuelStations = [
     "longitude": 12.56014,
     "prices": {
       "Benzina": 1.909,
-      "Gasolio": 2.109
+      "Gasolio": 2.089
     }
   },
   {
@@ -202897,7 +202853,7 @@ const realFuelStations = [
     "latitude": 41.904233,
     "longitude": 12.507021,
     "prices": {
-      "Benzina": 1.849,
+      "Benzina": 1.839,
       "Gasolio": 2.079
     }
   },
@@ -203791,7 +203747,7 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.859,
       "Gasolio": 2.109,
-      "GPL": 0.835
+      "GPL": 0.849
     }
   },
   {
@@ -203803,7 +203759,7 @@ const realFuelStations = [
     "longitude": 12.7967184,
     "prices": {
       "Benzina": 1.859,
-      "Gasolio": 2.099
+      "Gasolio": 2.089
     }
   },
   {
@@ -204403,7 +204359,7 @@ const realFuelStations = [
     "latitude": 43.99310090356277,
     "longitude": 12.644415182209032,
     "prices": {
-      "Benzina": 1.859,
+      "Benzina": 1.879,
       "Gasolio": 2.139,
       "Diesel Premium": 2.509
     }
@@ -204763,19 +204719,6 @@ const realFuelStations = [
     }
   },
   {
-    "id": 63329,
-    "name": "PETROL PUMP AND CAR WASH STATIONS DI AHMAD SHAKEEL",
-    "brand": "Api-Ip",
-    "address": "Via Emilia 175 47922, RIMINI",
-    "latitude": 44.0694476,
-    "longitude": 12.5196078,
-    "prices": {
-      "Benzina": 2.03,
-      "Gasolio": 2.23,
-      "GPL": 0.714
-    }
-  },
-  {
     "id": 63884,
     "name": "DISTRIBUTORE CARBURANTI DI CORTECCHIA DANILO E C. S.A.S.",
     "brand": "Api-Ip",
@@ -204963,7 +204906,7 @@ const realFuelStations = [
     "latitude": 44.104789290138505,
     "longitude": 12.488275478005404,
     "prices": {
-      "Benzina": 1.829,
+      "Benzina": 1.819,
       "Gasolio": 2.119,
       "GPL": 0.839,
       "Diesel Premium": 2.189
@@ -204989,7 +204932,7 @@ const realFuelStations = [
     "latitude": 44.09225489886268,
     "longitude": 12.481361934012831,
     "prices": {
-      "Benzina": 1.829,
+      "Benzina": 1.819,
       "Gasolio": 2.119,
       "Metano": 2.049,
       "GPL": 0.839
@@ -206380,8 +206323,8 @@ const realFuelStations = [
     "latitude": 45.019056081744026,
     "longitude": 12.225324304368542,
     "prices": {
-      "Benzina": 1.849,
-      "Gasolio": 2.129
+      "Benzina": 1.839,
+      "Gasolio": 2.109
     }
   },
   {
@@ -207378,7 +207321,7 @@ const realFuelStations = [
     "longitude": 15.157236152114878,
     "prices": {
       "Benzina": 1.899,
-      "Gasolio": 2.169,
+      "Gasolio": 2.149,
       "GPL": 0.899
     }
   },
@@ -207391,7 +207334,7 @@ const realFuelStations = [
     "longitude": 15.157236152114878,
     "prices": {
       "Benzina": 1.899,
-      "Gasolio": 2.169
+      "Gasolio": 2.149
     }
   },
   {
@@ -207931,7 +207874,7 @@ const realFuelStations = [
     "longitude": 15.359800322753927,
     "prices": {
       "Benzina": 1.899,
-      "Gasolio": 2.199
+      "Gasolio": 2.179
     }
   },
   {
@@ -208080,7 +208023,7 @@ const realFuelStations = [
     "latitude": 40.47068995026931,
     "longitude": 15.018881857395172,
     "prices": {
-      "GPL": 0.84
+      "GPL": 0.794
     }
   },
   {
@@ -208143,7 +208086,7 @@ const realFuelStations = [
     "longitude": 15.076728457672061,
     "prices": {
       "Benzina": 1.919,
-      "Gasolio": 2.199
+      "Gasolio": 2.139
     }
   },
   {
@@ -210211,8 +210154,8 @@ const realFuelStations = [
     "latitude": 40.66740185949182,
     "longitude": 15.474859401583672,
     "prices": {
-      "Benzina": 2.069,
-      "Gasolio": 2.259
+      "Benzina": 2.019,
+      "Gasolio": 2.239
     }
   },
   {
@@ -210491,7 +210434,7 @@ const realFuelStations = [
     "longitude": 14.794291595647104,
     "prices": {
       "Benzina": 1.879,
-      "Gasolio": 2.159,
+      "Gasolio": 2.139,
       "Diesel Premium": 2.559
     }
   },
@@ -210826,8 +210769,8 @@ const realFuelStations = [
     "longitude": 14.791377463271147,
     "prices": {
       "Benzina": 1.859,
-      "Gasolio": 2.119,
-      "Diesel Premium": 2.319
+      "Gasolio": 2.109,
+      "Diesel Premium": 2.309
     }
   },
   {
@@ -213107,9 +213050,9 @@ const realFuelStations = [
     "longitude": 11.324320088577224,
     "prices": {
       "Benzina": 1.869,
-      "Gasolio": 2.129,
+      "Gasolio": 2.119,
       "GPL": 0.849,
-      "Diesel Premium": 2.229
+      "Diesel Premium": 2.219
     }
   },
   {
@@ -213734,8 +213677,8 @@ const realFuelStations = [
     "latitude": 46.1373335,
     "longitude": 9.5357569,
     "prices": {
-      "Benzina": 1.829,
-      "Gasolio": 2.049
+      "Benzina": 1.859,
+      "Gasolio": 2.069
     }
   },
   {
@@ -213870,8 +213813,8 @@ const realFuelStations = [
     "latitude": 46.53959047065005,
     "longitude": 10.138176083564758,
     "prices": {
-      "Benzina": 1.494,
-      "Gasolio": 1.597
+      "Benzina": 1.489,
+      "Gasolio": 1.592
     }
   },
   {
@@ -214250,7 +214193,7 @@ const realFuelStations = [
     "longitude": 10.154430444971126,
     "prices": {
       "Benzina": 1.879,
-      "Gasolio": 2.159
+      "Gasolio": 2.129
     }
   },
   {
@@ -216317,8 +216260,8 @@ const realFuelStations = [
     "latitude": 36.6798203315,
     "longitude": 15.128274191266,
     "prices": {
-      "Benzina": 1.889,
-      "Gasolio": 2.139,
+      "Benzina": 1.909,
+      "Gasolio": 2.159,
       "GPL": 0.899
     }
   },
@@ -217245,7 +217188,7 @@ const realFuelStations = [
     "longitude": 8.322912149885497,
     "prices": {
       "Benzina": 1.879,
-      "Gasolio": 2.159
+      "Gasolio": 2.139
     }
   },
   {
@@ -217956,7 +217899,7 @@ const realFuelStations = [
     "longitude": 9.459421634674072,
     "prices": {
       "Benzina": 1.859,
-      "Gasolio": 2.119,
+      "Gasolio": 2.099,
       "GPL": 0.899
     }
   },
@@ -218625,8 +218568,8 @@ const realFuelStations = [
     "latitude": 41.23708,
     "longitude": 9.18758,
     "prices": {
-      "Benzina": 1.88,
-      "Gasolio": 2.14
+      "Benzina": 1.87,
+      "Gasolio": 2.13
     }
   },
   {
@@ -218637,8 +218580,8 @@ const realFuelStations = [
     "latitude": 41.1861836341008,
     "longitude": 9.268983453512192,
     "prices": {
-      "Benzina": 1.88,
-      "Gasolio": 2.14
+      "Benzina": 1.87,
+      "Gasolio": 2.13
     }
   },
   {
@@ -218701,8 +218644,8 @@ const realFuelStations = [
     "latitude": 40.74058038835877,
     "longitude": 8.52842889726162,
     "prices": {
-      "Benzina": 1.879,
-      "Gasolio": 2.139
+      "Benzina": 1.859,
+      "Gasolio": 2.119
     }
   },
   {
@@ -219306,8 +219249,8 @@ const realFuelStations = [
     "latitude": 40.519191559415354,
     "longitude": 8.72819726983641,
     "prices": {
-      "Benzina": 1.889,
-      "Gasolio": 2.149
+      "Benzina": 1.879,
+      "Gasolio": 2.139
     }
   },
   {
@@ -219418,8 +219361,8 @@ const realFuelStations = [
     "latitude": 40.50108055002828,
     "longitude": 8.476226499683435,
     "prices": {
-      "Benzina": 1.889,
-      "Gasolio": 2.149
+      "Benzina": 1.879,
+      "Gasolio": 2.139
     }
   },
   {
@@ -219726,8 +219669,8 @@ const realFuelStations = [
     "latitude": 39.369867074991404,
     "longitude": 9.173664450645447,
     "prices": {
-      "Benzina": 1.879,
-      "Gasolio": 2.146
+      "Benzina": 1.876,
+      "Gasolio": 2.129
     }
   },
   {
@@ -220121,7 +220064,7 @@ const realFuelStations = [
     "latitude": 39.40028656670808,
     "longitude": 9.034917801618576,
     "prices": {
-      "Benzina": 1.859,
+      "Benzina": 1.849,
       "Gasolio": 2.099,
       "GPL": 0.929
     }
@@ -220446,7 +220389,7 @@ const realFuelStations = [
     "longitude": 8.526039719581604,
     "prices": {
       "Benzina": 1.849,
-      "Gasolio": 2.149
+      "Gasolio": 2.139
     }
   },
   {
@@ -221066,7 +221009,7 @@ const realFuelStations = [
     "longitude": 9.569960832595825,
     "prices": {
       "Benzina": 1.869,
-      "Gasolio": 2.139
+      "Gasolio": 2.129
     }
   },
   {
@@ -221837,7 +221780,7 @@ const realFuelStations = [
     "longitude": 8.255229463788964,
     "prices": {
       "Benzina": 1.856,
-      "Gasolio": 2.126,
+      "Gasolio": 2.121,
       "Diesel Premium": 2.326
     }
   },
@@ -222010,7 +221953,7 @@ const realFuelStations = [
     "longitude": 8.274371046209126,
     "prices": {
       "Benzina": 1.849,
-      "Gasolio": 2.129,
+      "Gasolio": 2.119,
       "Diesel Premium": 2.369
     }
   },
@@ -222059,10 +222002,10 @@ const realFuelStations = [
     "latitude": 44.27463254173117,
     "longitude": 8.423718810081482,
     "prices": {
-      "Benzina": 1.932,
-      "Gasolio": 2.152,
+      "Benzina": 1.922,
+      "Gasolio": 2.122,
       "GPL": 0.892,
-      "Diesel Premium": 2.352
+      "Diesel Premium": 2.322
     }
   },
   {
@@ -222628,8 +222571,8 @@ const realFuelStations = [
     "latitude": 40.4678918,
     "longitude": 17.4008891,
     "prices": {
-      "Benzina": 1.879,
-      "Gasolio": 2.139,
+      "Benzina": 1.869,
+      "Gasolio": 2.129,
       "GPL": 0.749
     }
   },
@@ -222947,8 +222890,8 @@ const realFuelStations = [
     "latitude": 40.535828938207615,
     "longitude": 17.412785589694977,
     "prices": {
-      "Benzina": 1.86,
-      "Gasolio": 2.09,
+      "Benzina": 1.85,
+      "Gasolio": 2.08,
       "GPL": 0.83
     }
   },
@@ -223287,8 +223230,8 @@ const realFuelStations = [
     "latitude": 40.40887013674768,
     "longitude": 17.63224207175824,
     "prices": {
-      "Benzina": 1.879,
-      "Gasolio": 2.139
+      "Benzina": 1.869,
+      "Gasolio": 2.129
     }
   },
   {
@@ -223395,10 +223338,7 @@ const realFuelStations = [
     "latitude": 40.7185942,
     "longitude": 17.2193783,
     "prices": {
-      "Benzina": 1.839,
-      "Gasolio": 2.099,
-      "Metano": 2.29,
-      "GPL": 0.799
+      "Metano": 2.15
     }
   },
   {
@@ -223459,8 +223399,8 @@ const realFuelStations = [
     "latitude": 40.59787765985784,
     "longitude": 17.113167361780356,
     "prices": {
-      "Benzina": 1.879,
-      "Gasolio": 2.139
+      "Benzina": 1.876,
+      "Gasolio": 2.136
     }
   },
   {
@@ -224341,7 +224281,7 @@ const realFuelStations = [
     "longitude": 17.225625,
     "prices": {
       "Benzina": 1.859,
-      "Gasolio": 2.119
+      "Gasolio": 2.099
     }
   },
   {
@@ -224449,7 +224389,7 @@ const realFuelStations = [
     "latitude": 40.421030511910864,
     "longitude": 17.247709035873413,
     "prices": {
-      "Benzina": 1.859,
+      "Benzina": 1.879,
       "Gasolio": 2.099,
       "Metano": 2.399,
       "GPL": 0.799
@@ -224500,8 +224440,8 @@ const realFuelStations = [
     "latitude": 40.41437398375507,
     "longitude": 17.265093103051186,
     "prices": {
-      "Benzina": 1.865,
-      "Gasolio": 2.095
+      "Benzina": 1.855,
+      "Gasolio": 2.075
     }
   },
   {
@@ -224635,8 +224575,8 @@ const realFuelStations = [
     "latitude": 40.46042076142628,
     "longitude": 17.277642488479614,
     "prices": {
-      "Benzina": 1.886,
-      "Gasolio": 2.116
+      "Benzina": 1.879,
+      "Gasolio": 2.109
     }
   },
   {
@@ -225137,8 +225077,8 @@ const realFuelStations = [
     "latitude": 42.62633977893356,
     "longitude": 13.810173869132996,
     "prices": {
-      "Benzina": 1.799,
-      "Gasolio": 2.049,
+      "Benzina": 1.829,
+      "Gasolio": 2.079,
       "Metano": 2.399
     }
   },
@@ -225408,8 +225348,8 @@ const realFuelStations = [
     "latitude": 42.77386323364265,
     "longitude": 13.95200103521347,
     "prices": {
-      "Benzina": 1.868,
-      "Gasolio": 2.099,
+      "Benzina": 1.888,
+      "Gasolio": 2.129,
       "GPL": 0.858
     }
   },
@@ -226415,7 +226355,7 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.859,
       "Gasolio": 2.119,
-      "GPL": 0.859
+      "GPL": 0.879
     }
   },
   {
@@ -226948,9 +226888,7 @@ const realFuelStations = [
     "latitude": 46.150079669636185,
     "longitude": 11.270748227834702,
     "prices": {
-      "Benzina": 1.879,
-      "Gasolio": 2.159,
-      "Diesel Premium": 2.429
+      "Benzina": 2.169
     }
   },
   {
@@ -226961,8 +226899,8 @@ const realFuelStations = [
     "latitude": 46.12869368471671,
     "longitude": 11.237956881523132,
     "prices": {
-      "Benzina": 1.869,
-      "Gasolio": 2.139,
+      "Benzina": 1.859,
+      "Gasolio": 2.119,
       "Diesel Premium": 2.429
     }
   },
@@ -227102,8 +227040,8 @@ const realFuelStations = [
     "latitude": 45.996627886771606,
     "longitude": 11.259255169168814,
     "prices": {
-      "Benzina": 1.839,
-      "Gasolio": 2.127
+      "Gasolio": 2.127,
+      "Benzina": 1.998
     }
   },
   {
@@ -227786,7 +227724,7 @@ const realFuelStations = [
     "longitude": 11.815415193447734,
     "prices": {
       "Benzina": 1.879,
-      "Gasolio": 2.149
+      "Gasolio": 2.109
     }
   },
   {
@@ -228116,7 +228054,7 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.839,
       "Gasolio": 2.119,
-      "GPL": 0.919
+      "GPL": 0.899
     }
   },
   {
@@ -229123,7 +229061,7 @@ const realFuelStations = [
     "longitude": 11.05819361534418,
     "prices": {
       "Benzina": 1.809,
-      "Gasolio": 2.099
+      "Gasolio": 2.079
     }
   },
   {
@@ -229975,7 +229913,7 @@ const realFuelStations = [
     "latitude": 44.84510298656677,
     "longitude": 7.312377020716667,
     "prices": {
-      "Benzina": 1.899,
+      "Benzina": 1.949,
       "Gasolio": 2.199
     }
   },
@@ -229987,8 +229925,8 @@ const realFuelStations = [
     "latitude": 45.018744938770375,
     "longitude": 7.481237870756541,
     "prices": {
-      "Benzina": 1.855,
-      "Gasolio": 2.129
+      "Benzina": 1.849,
+      "Gasolio": 2.115
     }
   },
   {
@@ -230620,8 +230558,8 @@ const realFuelStations = [
     "latitude": 45.35660734778953,
     "longitude": 7.734096285009753,
     "prices": {
-      "Benzina": 1.849,
-      "Gasolio": 2.125,
+      "Benzina": 1.845,
+      "Gasolio": 2.115,
       "GPL": 0.849
     }
   },
@@ -230757,8 +230695,8 @@ const realFuelStations = [
     "latitude": 45.432506592510556,
     "longitude": 7.254401809939509,
     "prices": {
-      "Benzina": 1.869,
-      "Gasolio": 2.159
+      "Benzina": 1.859,
+      "Gasolio": 2.149
     }
   },
   {
@@ -231415,8 +231353,8 @@ const realFuelStations = [
     "latitude": 45.1321464,
     "longitude": 7.5778037,
     "prices": {
-      "Benzina": 1.879,
-      "Gasolio": 2.159,
+      "Benzina": 1.849,
+      "Gasolio": 2.129,
       "Metano": 1.999,
       "GPL": 0.849
     }
@@ -232887,8 +232825,8 @@ const realFuelStations = [
     "latitude": 45.03399668329657,
     "longitude": 6.834845627252093,
     "prices": {
-      "Benzina": 1.886,
-      "Diesel Premium": 2.146
+      "Benzina": 1.876,
+      "Diesel Premium": 2.136
     }
   },
   {
@@ -233616,7 +233554,7 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.858,
       "Gasolio": 2.138,
-      "GPL": 0.835,
+      "GPL": 0.839,
       "Diesel Premium": 2.198
     }
   },
@@ -235575,8 +235513,8 @@ const realFuelStations = [
     "latitude": 45.0315594391611,
     "longitude": 7.613514896536242,
     "prices": {
-      "Benzina": 1.859,
-      "Gasolio": 2.129
+      "Benzina": 1.849,
+      "Gasolio": 2.119
     }
   },
   {
@@ -235884,6 +235822,18 @@ const realFuelStations = [
     }
   },
   {
+    "id": 60324,
+    "name": "ERRETRE S.R.L.",
+    "brand": "Pompe Bianche",
+    "address": "Piazza Giovanni Bottesini  10154, TORINO",
+    "latitude": 45.088500035938125,
+    "longitude": 7.696705288360612,
+    "prices": {
+      "Benzina": 1.859,
+      "Gasolio": 2.099
+    }
+  },
+  {
     "id": 63750,
     "name": "ALAMI SERVICE",
     "brand": "Esso",
@@ -236008,7 +235958,7 @@ const realFuelStations = [
     "longitude": 7.629278885180611,
     "prices": {
       "Benzina": 1.869,
-      "Gasolio": 2.139,
+      "Gasolio": 2.129,
       "Diesel Premium": 2.479
     }
   },
@@ -237410,7 +237360,7 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.869,
       "Gasolio": 2.099,
-      "GPL": 0.879
+      "GPL": 0.849
     }
   },
   {
@@ -238388,7 +238338,7 @@ const realFuelStations = [
     "longitude": 12.791770696640015,
     "prices": {
       "Benzina": 1.829,
-      "Gasolio": 2.099
+      "Gasolio": 2.089
     }
   },
   {
@@ -238876,8 +238826,8 @@ const realFuelStations = [
     "latitude": 37.79362605977189,
     "longitude": 12.441341612268388,
     "prices": {
-      "Benzina": 1.879,
-      "Gasolio": 2.139,
+      "Benzina": 1.869,
+      "Gasolio": 2.129,
       "Diesel Premium": 2.379
     }
   },
@@ -239814,8 +239764,8 @@ const realFuelStations = [
     "latitude": 37.70725112209311,
     "longitude": 12.516303062438965,
     "prices": {
-      "Benzina": 1.789,
-      "Gasolio": 2.024,
+      "Benzina": 1.819,
+      "Gasolio": 2.094,
       "GPL": 0.874
     }
   },
@@ -241007,7 +240957,7 @@ const realFuelStations = [
     "longitude": 12.096901432965858,
     "prices": {
       "Benzina": 1.879,
-      "Gasolio": 2.149
+      "Gasolio": 2.139
     }
   },
   {
@@ -241058,7 +241008,7 @@ const realFuelStations = [
     "longitude": 12.132721272228885,
     "prices": {
       "Benzina": 1.857,
-      "Gasolio": 2.123
+      "Gasolio": 2.116
     }
   },
   {
@@ -241070,7 +241020,7 @@ const realFuelStations = [
     "longitude": 12.093738570022587,
     "prices": {
       "Benzina": 1.857,
-      "Gasolio": 2.123
+      "Gasolio": 2.116
     }
   },
   {
@@ -241279,18 +241229,6 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.849,
       "Gasolio": 2.129
-    }
-  },
-  {
-    "id": 9068,
-    "name": "STAZIONE DI SERVIZIO I.P. DI BERNACCHIA MAURIZIO",
-    "brand": "Retitalia",
-    "address": "VASCIGLIANO 64 05039, STRONCONE",
-    "latitude": 42.496525155400434,
-    "longitude": 12.627158554512807,
-    "prices": {
-      "Benzina": 1.999,
-      "Gasolio": 2.259
     }
   },
   {
@@ -242489,7 +242427,7 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.969,
       "GPL": 0.869,
-      "Diesel Premium": 2.221
+      "Diesel Premium": 2.216
     }
   },
   {
@@ -243104,7 +243042,7 @@ const realFuelStations = [
     "longitude": 12.443333805663483,
     "prices": {
       "Benzina": 1.829,
-      "Gasolio": 2.099
+      "Gasolio": 2.089
     }
   },
   {
@@ -243277,8 +243215,8 @@ const realFuelStations = [
     "longitude": 12.320259402446709,
     "prices": {
       "Benzina": 1.879,
-      "Gasolio": 2.119,
-      "Diesel Premium": 2.239
+      "Gasolio": 2.109,
+      "Diesel Premium": 2.229
     }
   },
   {
@@ -243329,7 +243267,7 @@ const realFuelStations = [
     "longitude": 12.28154606745909,
     "prices": {
       "Benzina": 1.848,
-      "Gasolio": 2.118
+      "Gasolio": 2.098
     }
   },
   {
@@ -243820,8 +243758,8 @@ const realFuelStations = [
     "latitude": 45.844096263076004,
     "longitude": 12.347737186508198,
     "prices": {
-      "Benzina": 1.859,
-      "Gasolio": 2.149,
+      "Benzina": 1.849,
+      "Gasolio": 2.099,
       "Diesel Premium": 2.249
     }
   },
@@ -243860,7 +243798,7 @@ const realFuelStations = [
     "longitude": 11.97240874171257,
     "prices": {
       "Benzina": 1.879,
-      "Gasolio": 2.149,
+      "Gasolio": 2.139,
       "GPL": 0.779,
       "Diesel Premium": 2.269
     }
@@ -244437,7 +244375,7 @@ const realFuelStations = [
     "latitude": 45.79490364482314,
     "longitude": 12.51586061349304,
     "prices": {
-      "Benzina": 1.849,
+      "Benzina": 1.839,
       "Gasolio": 2.099,
       "GPL": 0.859
     }
@@ -244882,10 +244820,10 @@ const realFuelStations = [
     "longitude": 11.941917,
     "prices": {
       "Benzina": 1.849,
-      "Gasolio": 2.099,
+      "Gasolio": 2.089,
       "Metano": 2.097,
       "GPL": 0.859,
-      "Diesel Premium": 2.199
+      "Diesel Premium": 2.189
     }
   },
   {
@@ -246733,6 +246671,8 @@ const realFuelStations = [
     "latitude": 46.016266,
     "longitude": 13.1452659,
     "prices": {
+      "Benzina": 1.859,
+      "Gasolio": 2.129,
       "GPL": 0.829
     }
   },
@@ -247002,6 +246942,18 @@ const realFuelStations = [
     }
   },
   {
+    "id": 31589,
+    "name": "NUOVA SIDAP S.R.L.",
+    "brand": "Tamoil",
+    "address": "Autostrada A23 UDINE-CARNIA-TARVISIO, Km. 37,1, dir. Est - 33010, COLLOREDO DI MONTE ALBANO",
+    "latitude": 46.1881498281879,
+    "longitude": 13.116044998168945,
+    "prices": {
+      "Benzina": 1.995,
+      "Gasolio": 2.199
+    }
+  },
+  {
     "id": 62761,
     "name": "SARNI S.R.L.",
     "brand": "Sarni Oil",
@@ -247073,7 +247025,7 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.829,
       "Gasolio": 2.099,
-      "GPL": 0.824
+      "GPL": 0.834
     }
   },
   {
@@ -248414,7 +248366,7 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.839,
       "Gasolio": 2.109,
-      "GPL": 0.824
+      "GPL": 0.834
     }
   },
   {
@@ -248818,8 +248770,8 @@ const realFuelStations = [
     "latitude": 46.5054986127405,
     "longitude": 13.569216447347458,
     "prices": {
-      "Benzina": 2.086,
-      "Gasolio": 2.36
+      "Benzina": 2.053,
+      "Gasolio": 2.281
     }
   },
   {
@@ -249042,6 +248994,7 @@ const realFuelStations = [
     "latitude": 46.1708734,
     "longitude": 13.2062997,
     "prices": {
+      "Benzina": 1.849,
       "Gasolio": 2.099,
       "GPL": 0.829
     }
@@ -249428,7 +249381,7 @@ const realFuelStations = [
     "longitude": 13.227756126986773,
     "prices": {
       "Benzina": 1.869,
-      "Gasolio": 2.139
+      "Gasolio": 2.129
     }
   },
   {
@@ -249825,8 +249778,8 @@ const realFuelStations = [
     "latitude": 45.84015006126245,
     "longitude": 8.761440854401604,
     "prices": {
-      "Benzina": 1.889,
-      "Gasolio": 2.139
+      "Benzina": 1.869,
+      "Gasolio": 2.129
     }
   },
   {
@@ -249946,8 +249899,8 @@ const realFuelStations = [
     "latitude": 45.788675021920895,
     "longitude": 8.809844116624667,
     "prices": {
-      "Benzina": 1.859,
-      "Gasolio": 2.099
+      "Benzina": 1.849,
+      "Gasolio": 2.079
     }
   },
   {
@@ -250082,7 +250035,7 @@ const realFuelStations = [
     "longitude": 8.819097709966561,
     "prices": {
       "Benzina": 1.859,
-      "Gasolio": 2.147,
+      "Gasolio": 2.119,
       "Diesel Premium": 1.759
     }
   },
@@ -251312,18 +251265,6 @@ const realFuelStations = [
     }
   },
   {
-    "id": 19217,
-    "name": "FUMAGALLI & MORANDI S.N.C DI FUMAGALLI ANTONELLA & C.",
-    "brand": "Sommese Petroli",
-    "address": "VIA GIUSEPPE GARIBALDI 83 21055, GORLA MINORE",
-    "latitude": 45.65115185264066,
-    "longitude": 8.896482135582005,
-    "prices": {
-      "Benzina": 1.899,
-      "Gasolio": 2.179
-    }
-  },
-  {
     "id": 37667,
     "name": "ARPI S.A.S DI SANTUCCI MICOL & C.",
     "brand": "Api-Ip",
@@ -251854,7 +251795,7 @@ const realFuelStations = [
     "longitude": 9.017969219525636,
     "prices": {
       "Benzina": 1.869,
-      "Gasolio": 2.139
+      "Gasolio": 2.127
     }
   },
   {
@@ -252504,7 +252445,7 @@ const realFuelStations = [
     "longitude": 8.839781,
     "prices": {
       "Benzina": 1.859,
-      "Gasolio": 2.129
+      "Gasolio": 2.119
     }
   },
   {
@@ -253617,7 +253558,7 @@ const realFuelStations = [
       "Benzina": 1.878,
       "Gasolio": 2.127,
       "Metano": 1.999,
-      "GPL": 0.828
+      "GPL": 0.839
     }
   },
   {
@@ -253878,7 +253819,7 @@ const realFuelStations = [
     "longitude": 8.260061144828796,
     "prices": {
       "Benzina": 1.869,
-      "Gasolio": 2.119
+      "Gasolio": 2.099
     }
   },
   {
@@ -254567,8 +254508,21 @@ const realFuelStations = [
     "latitude": 45.354494946978974,
     "longitude": 12.091564701991274,
     "prices": {
-      "Benzina": 1.809,
-      "Gasolio": 2.049
+      "Benzina": 1.829,
+      "Gasolio": 2.079
+    }
+  },
+  {
+    "id": 35598,
+    "name": "GASOLINE SERVICE S.R.L.",
+    "brand": "Loro",
+    "address": "VIA TRENTINO 30/B 30010, CAMPOLONGO MAGGIORE",
+    "latitude": 45.35497229199863,
+    "longitude": 12.030169116857905,
+    "prices": {
+      "Benzina": 1.819,
+      "Gasolio": 2.109,
+      "GPL": 0.849
     }
   },
   {
@@ -254782,18 +254736,6 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.839,
       "Gasolio": 2.129
-    }
-  },
-  {
-    "id": 20768,
-    "name": "PAPER S.R.L.",
-    "brand": "Pompe Bianche",
-    "address": "LOCALITA' SAN PIETRO S.P. 85 - CORTE DOLFINA 92 30014, CAVARZERE",
-    "latitude": 45.115109414771396,
-    "longitude": 12.188142020316263,
-    "prices": {
-      "Benzina": 2.129,
-      "Gasolio": 2.32
     }
   },
   {
@@ -256178,7 +256120,7 @@ const realFuelStations = [
     "prices": {
       "Benzina": 1.885,
       "Gasolio": 2.145,
-      "Diesel Premium": 2.255
+      "Diesel Premium": 2.245
     }
   },
   {
@@ -259159,8 +259101,8 @@ const realFuelStations = [
     "latitude": 45.527051888813574,
     "longitude": 11.495316412897523,
     "prices": {
-      "Benzina": 1.849,
-      "Gasolio": 2.109
+      "Benzina": 1.839,
+      "Gasolio": 2.099
     }
   },
   {
@@ -260038,8 +259980,8 @@ const realFuelStations = [
     "latitude": 45.70994181935163,
     "longitude": 11.676831990480423,
     "prices": {
-      "Benzina": 1.859,
-      "Gasolio": 2.139,
+      "Benzina": 1.849,
+      "Gasolio": 2.099,
       "Metano": 2.299,
       "GPL": 0.849
     }
@@ -260626,7 +260568,7 @@ const realFuelStations = [
     "longitude": 11.400852203369135,
     "prices": {
       "Benzina": 1.859,
-      "Gasolio": 2.109,
+      "Gasolio": 2.099,
       "GPL": 0.859
     }
   },
@@ -261334,8 +261276,8 @@ const realFuelStations = [
     "latitude": 45.5668325,
     "longitude": 11.5160838,
     "prices": {
-      "Benzina": 1.789,
-      "Gasolio": 2.064,
+      "Benzina": 1.784,
+      "Gasolio": 2.059,
       "GPL": 0.835
     }
   },
@@ -263942,8 +263884,8 @@ const realFuelStations = [
     "latitude": 45.35163933217002,
     "longitude": 11.206878125667572,
     "prices": {
-      "Benzina": 1.829,
-      "Gasolio": 2.079
+      "Benzina": 1.849,
+      "Gasolio": 2.099
     }
   },
   {
@@ -263990,8 +263932,8 @@ const realFuelStations = [
     "latitude": 45.23780480826454,
     "longitude": 11.101705232532595,
     "prices": {
-      "Benzina": 1.874,
-      "Gasolio": 2.134
+      "Benzina": 1.864,
+      "Gasolio": 2.124
     }
   },
   {
@@ -264561,9 +264503,9 @@ const realFuelStations = [
     "longitude": 11.234126687049866,
     "prices": {
       "Benzina": 1.899,
-      "Gasolio": 2.139,
+      "Gasolio": 2.119,
       "GPL": 0.912,
-      "Diesel Premium": 2.339
+      "Diesel Premium": 2.319
     }
   },
   {
@@ -264668,8 +264610,8 @@ const realFuelStations = [
     "latitude": 45.40928064903593,
     "longitude": 10.84941395337295,
     "prices": {
-      "Benzina": 1.869,
-      "Gasolio": 2.119,
+      "Benzina": 1.879,
+      "Gasolio": 2.109,
       "Diesel Premium": 2.259
     }
   },
@@ -265005,18 +264947,6 @@ const realFuelStations = [
     "address": "CORSO MILANO 108 37138, VERONA",
     "latitude": 45.44575912767978,
     "longitude": 10.955779105424881,
-    "prices": {
-      "Benzina": 1.839,
-      "Gasolio": 2.129
-    }
-  },
-  {
-    "id": 57768,
-    "name": "APSA S.R.L.",
-    "brand": "Pompe Bianche",
-    "address": "Piazzale Porta Nuova 3 37122, VERONA",
-    "latitude": 45.4217664,
-    "longitude": 10.9704257,
     "prices": {
       "Benzina": 1.839,
       "Gasolio": 2.129
@@ -268536,9 +268466,9 @@ const realFuelStations = [
     "latitude": 38.61230083569632,
     "longitude": 16.069991290569305,
     "prices": {
-      "Benzina": 1.885,
-      "Gasolio": 2.145,
-      "Diesel Premium": 2.245
+      "Benzina": 1.875,
+      "Gasolio": 2.135,
+      "Diesel Premium": 2.235
     }
   },
   {
@@ -269105,7 +269035,7 @@ function getCurrentTimestamp() {
 
 // Return data update timestamp
 function updateDataTimestamp() {
-    return "Dati aggiornati: 28/12/2026 12:00";
+    return "Dati aggiornati: 29/12/2026 09:00";
 }
 
 // Export for use in app.js
